@@ -2,7 +2,7 @@
 
 # ACC (Apollo CPU Core)
 
-Una CPU sintetizable en **FPGAs libres**, descrita en **Verilog**, basada en la utilizada en el ordenador de navegación del **Apollo XI** en su aterrizaje en la luna
+Una CPU sintetizable en **FPGAs libres**, descrita en **Verilog**, basada en la utilizada en el **ordenador de navegación** del **Apollo XI** en su aterrizaje en la luna
 
 # Información
 
