@@ -4,6 +4,15 @@
 
 Una CPU sintetizable en **FPGAs libres**, descrita en **Verilog**, basada en la utilizada en el **ordenador de navegación** del **Apollo XI** en su aterrizaje en la luna
 
+## Introducción
+TODO
+
+## Motivación
+TODO
+
+## Historia
+TODO
+
 ## Autor
 * Juan González-Gomez (Obijuan)
 
