@@ -9,7 +9,7 @@ Una CPU sintetizable en **FPGAs libres**, descrita en **Verilog**, basada en la 
 
 ## Licencia
 * **Código**: [licencia GPL](https://github.com/Obijuan/ACC/blob/master/LICENSE)
-* **El resto de material**: Creative Commons By-SA
+* **El resto de material**: [ Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
 
 ## Más información
 
