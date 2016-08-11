@@ -8,4 +8,6 @@ Recopilación de informacion sobre la CPU del Apollo XI
 
 * [Computador de Navegación del Apollo](https://es.wikipedia.org/wiki/Apollo_Guidance_Computer) (Wikipedia)
 
+# Créditos
 
+* [Imagen agc_view.jpg](https://commons.wikimedia.org/w/index.php?curid=3984038): De The original uploader was Grabert de Wikipedia en alemán - Transferido desde de.wikipedia a Commons por henristosch., Dominio público, 
