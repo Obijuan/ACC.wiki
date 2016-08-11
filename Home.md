@@ -8,8 +8,8 @@ Una CPU sintetizable en **FPGAs libres**, descrita en **Verilog**, basada en la 
 * Juan González-Gomez (Obijuan)
 
 ## Licencia
-* Todo el código (verilog y python) tiene una licencia GPL v3
-* El resto de material (imágenes, vídeos, esquemas...) tiene una licencia Creative Commons By-SA
+* **Código**: [licencia GPL](https://github.com/Obijuan/ACC/blob/master/LICENSE)
+* **El resto de material**: Creative Commons By-SA
 
 ## Más información
 
