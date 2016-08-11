@@ -5,6 +5,11 @@
 Una CPU sintetizable en **FPGAs libres**, descrita en **Verilog**, basada en la utilizada en el **ordenador de navegación** del **Apollo XI** en su aterrizaje en la luna
 
 ## Introducción
+
+| [Módulo de Mando](https://es.wikipedia.org/wiki/M%C3%B3dulo_de_mando_y_servicio) | xxxxx
+|-----------------|----------
+| [[https://github.com/Obijuan/ACC/raw/master/wiki/Apollo_CSM_lunar_orbit.jpg|width=300px]] | [[|width=300px]]
+
 TODO
 
 ## Motivación
