@@ -1,3 +1,5 @@
+![](https://github.com/Obijuan/ACC/raw/master/wiki/Agc_view.jpg)
+
 # ACC (Apollo CPU Core)
 
 Una CPU sintetizable en **FPGAs libres**, descrita en **Verilog**, basada en la utilizada en el ordenador de navegación del **Apollo XI** en su aterrizaje en la luna
