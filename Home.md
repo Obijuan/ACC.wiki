@@ -11,7 +11,7 @@ Una CPU sintetizable en **FPGAs libres**, descrita en **Verilog**, basada en la 
 * **Código**: [licencia GPL](https://github.com/Obijuan/ACC/blob/master/LICENSE)
 * **El resto de material**: Imágenes, textos, diagramas, vídeos... [ Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
 
-| Cógido | Resto material
+| Código | Resto material
 |------|------
 | [[https://github.com/Obijuan/ACC/raw/master/wiki/gnu-gpl.png|width=150px]]  | [[https://github.com/Obijuan/ACC/raw/master/wiki/attribution-share-alike-creative-commons-license.png|width=150px]]
 
