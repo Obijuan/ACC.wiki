@@ -38,5 +38,5 @@ Recopilación de informacion sobre la CPU del Apollo XI
 ## Créditos
 
 * [Imagen Computador de navegación](https://commons.wikimedia.org/w/index.php?curid=3984038): Wikimedia Commons, Dominio público.
-* [Imagen Módulo de mando](https://commons.wikimedia.org/w/index.php?curid=243484) De NASA - (http://www.hq.nasa.gov/office/pao/History/alsj/a15/as15-88-11963.jpg), Dominio público.
+* [Imagen Módulo de mando](https://commons.wikimedia.org/w/index.php?curid=243484) De NASA, Dominio público.
 * [Imagen módulo lunar](https://commons.wikimedia.org/w/index.php?curid=31907) De Neil Armstrong - NASA Apollo. Prepared and restored by Kipp Teague., Dominio público.
