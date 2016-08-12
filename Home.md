@@ -22,6 +22,16 @@ Si con esta CPU, lograron que el apollo navegase hasta la luna, seguro que es po
 
 El ACC es una **implementación simplificada del AGC**, en **Verilog**, y que se pueda **sintetizar en FPGAs libres**. No es una réplica exacta, ni incluye toda su funcionalidad ni todas sus intrucciones del AGC. La idea es que se pueda programar utilizando un **subconjunto de las instrucciones originales**, y que se pueda usar para **nuestros proyectos de makers**
 
+## Familia ACC: Aprendiendo paso a paso
+
+TODO
+
+### ACC0
+
+TODO
+
+### ACC1
+
 ## Historia
 TODO
 
