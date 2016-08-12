@@ -30,21 +30,8 @@ Iremos implementando el ACC poco a poco, mediante versiones simplificadas que no
 
 | Documentación ACC   |  Descripción
 |---------------------|--------------
-|                     |
-
-
-
-### ACC0
-
-* **Descripción**: Versión **Hola mundo** de toma de contacto. Es una memoria **ROM de 2K** con el **registro S** para su direccionamiento y el **registro G** (de 15 bits) para la carga de las instrucciones. Los  7 bits más significativos de cada palabra se muestran por los leds de la [tarjeta Icezum](https://github.com/FPGAwars/icezum/wiki). El botón SW1 se usa para incrementar la dirección y el SW2 para decrementarla
-
-* **Objetivo**: Poner a punto las **herramientas software** para programar el ACC. Tener un primer contacto con el mapa de memoria. Tocar el hardware real desde el primer momento sintentizándolo en **FPGAs libres** y jugando con él.
-
-![](https://github.com/Obijuan/ACC/raw/master/wiki/ACC0-diagram.png)
-
-Work in progress
-
-### ACC1
+|  [ACC0](https://github.com/Obijuan/ACC/wiki/ACC0) | Versión "Hola Mundo". Memoria ROM de 2K con registro S para su direccionamiento y Registro G (15 bits) para lectura de instrucciones
+|  ACC1   |  Por definir
 
 ## Historia
 TODO
