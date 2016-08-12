@@ -14,6 +14,8 @@ El **ordenador de navegación** del [Apollo XI](https://es.wikipedia.org/wiki/Ap
 (AGC) es el que controlaba la orientación y navegación del [Módulo de Mando](https://es.wikipedia.org/wiki/M%C3%B3dulo_de_mando_y_servicio) y del [Módulo lunar](https://es.wikipedia.org/wiki/M%C3%B3dulo_lunar). Había por tanto dos AGC independientes en cada misión apollo.
 
 ## Motivación
+¿No sería genial hacerte un robot que use la CPU del Apollo? ¿O usarla como controlador para alguno de tus proyectos? Esto es posible usando FPGAs
+
 TODO
 
 ## Historia
