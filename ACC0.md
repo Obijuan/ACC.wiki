@@ -29,8 +29,13 @@ Empezamos a diseñar nuestro micro con una **memoria ROM de 2K** y **16 bits de 
 |  0   |   1   |  Decremento en una unidad
 |  1   |   1   |  Incrento en una unidad (inc tiene prioridad sobre dec)
 
+Las señales inc y dec están conectadas a los botones **SW1** y **SW2** de la [tarjeta Icezum](https://github.com/FPGAwars/icezum/wiki), a través de un **circuito antirrebotes**. Este circuito genera un pulso de 1 ciclo de reloj de anchura cada vez que se aprieta el botón.
+
+La palabra leída de memoria se almacena en el **registro G**, de **15 bits** (el bit más significativo es el de paridad, que se descarta). Los **7 bits más significativos** del registro G se envían a los **leds** para su visualización
 
 ### Diagrama de bloques
+
+El diagrama de bloques del ACC0 se muestra en la siguiete figura:
 
 ![](https://github.com/Obijuan/ACC/raw/master/wiki/ACC0-diagram.png)
 
