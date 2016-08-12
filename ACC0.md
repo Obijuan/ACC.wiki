@@ -37,7 +37,7 @@ La palabra leída de memoria se almacena en el **registro G**, de **15 bits** (e
 
 El diagrama de bloques del ACC0 se muestra en la siguiete figura:
 
-![](https://github.com/Obijuan/ACC/raw/master/wiki/ACC0-diagram.png)
+![](https://github.com/Obijuan/ACC/raw/master/wiki/ACC0/ACC0-diagram.png)
 
 ## ACC0 en Icestudio
 
