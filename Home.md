@@ -16,7 +16,7 @@ El **ordenador de navegación** del [Apollo XI](https://es.wikipedia.org/wiki/Ap
 ## Motivación
 ¿No sería genial hacerte un **robot** que use la **CPU del Apollo**? ¿O usarla como **controlador** para alguno de tus proyectos? ¿Quieres **aprender** cómo se programa la CPU que guió la **primera nave que aterrizó en la luna**? Esto es posible usando **FPGAs**
 
-**Si con esta CPU, lograron que el apollo navegase hasta la luna, seguro que es posible usarlo para hacer un robot siguelíneas :-D**
+**Si con esta CPU lograron que el apollo navegase hasta la luna, seguro que es posible usarlo para hacer un robot siguelíneas :-D**
 
 ## Qué es ACC
 
