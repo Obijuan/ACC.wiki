@@ -1,6 +1,6 @@
 # ACC0: Apollo CPU Core 0
 
-Toma de contacto
+Toma de contacto. Empezamos nuestro viaje espacial
 
 ## Introducción
 
@@ -39,4 +39,21 @@ El diagrama de bloques del ACC0 se muestra en la siguiete figura:
 
 ![](https://github.com/Obijuan/ACC/raw/master/wiki/ACC0-diagram.png)
 
+## ACC0 en Icestudio
 
+## ACC0 en Verilog
+
+## Funcionamiento
+
+TODO
+
+## Herramientas
+### Ensamblador yaYUL
+### Generador de ROM
+### Simulador 
+
+## Programa test.ags
+
+## Instrucciones de uso
+
+TODO
