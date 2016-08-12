@@ -20,8 +20,14 @@ Al arrancar, el AGC empieza a ejecutar el código que se encuentra en la *direcc
 
 ## Descripción del ACC0
 
-Empezamos a diseñar nuestro micro con una **memoria ROM de 2K** y **16 bits de datos**, mapeada a partir de la dirección 0x800 (dirección de arranque).  Esta memoria se direcciona mediante el registro S, de 12 bits, que tiene dos entradas de control: **inc** y **dec**, que permiten incrementar la dirección o decrementarla en 1 unidad, cuando están activas
+Empezamos a diseñar nuestro micro con una **memoria ROM de 2K** y **16 bits de datos**, mapeada a partir de la **dirección 0x800** (dirección de arranque).  Esta memoria se direcciona mediante el **registro S**, de **12 bits**, que tiene dos entradas de control: **inc** y **dec**, que permiten incrementar la dirección o decrementarla en 1 unidad, según la señal que está activada:
 
+| inc  |  dec  |  Acción en registro S
+|------|-------|------------------------
+|  0   |   0   |  Sin modificación
+|  1   |   0   |  Incremento en una unidad
+|  0   |   1   |  Decremento en una unidad
+|  1   |   1   |  Incrento en una unidad (inc tiene prioridad sobre dec)
 
 
 ### Diagrama de bloques
