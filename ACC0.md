@@ -10,7 +10,7 @@ Versión **Hola mundo** de toma de contacto. Es una memoria **ROM de 2K** con el
 
 Poner a punto las **herramientas software** para programar el ACC. Tener un primer contacto con el mapa de memoria. Tocar el hardware real desde el primer momento sintentizándolo en **FPGAs libres** y jugando con él.
 
-## Memoria en el AGC
+## Teoría: Memoria en el AGC
 
 El **bus de direcciones** del AGC es de **12 bits**, lo que permite direccionar hasta **4K**. El mapa de memoria se divide en **4 bloques de 1K**. De ellos, el bloque 0 es de memoria RAM y los 3 siguientes de memoria ROM. 
 
@@ -40,6 +40,10 @@ El diagrama de bloques del ACC0 se muestra en la siguiete figura:
 ![](https://github.com/Obijuan/ACC/raw/master/wiki/ACC0-diagram.png)
 
 ## ACC0 en Icestudio
+
+El ACC0 está disponible para [Icesstudio](https://github.com/FPGAwars/icestudio), lo que permite ver todos sus componentes fácilmente y también sintetizarlo para las **FPGAs libres**. Se encuentra en el directorio [ACC0/hw/roadmap/10-ACC0](https://github.com/Obijuan/ACC/tree/master/hw/roadmap/10-ACC0)
+
+![]()
 
 ## ACC0 en Verilog
 
