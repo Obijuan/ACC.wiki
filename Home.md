@@ -14,9 +14,13 @@ El **ordenador de navegación** del [Apollo XI](https://es.wikipedia.org/wiki/Ap
 (AGC) es el que controlaba la orientación y navegación del [Módulo de Mando](https://es.wikipedia.org/wiki/M%C3%B3dulo_de_mando_y_servicio) y del [Módulo lunar](https://es.wikipedia.org/wiki/M%C3%B3dulo_lunar). Había por tanto dos AGC independientes en cada misión apollo.
 
 ## Motivación
-¿No sería genial hacerte un robot que use la CPU del Apollo? ¿O usarla como controlador para alguno de tus proyectos? Esto es posible usando FPGAs
+¿No sería genial hacerte un **robot** que use la **CPU del Apollo**? ¿O usarla como **controlador** para alguno de tus proyectos? ¿Quieres aprender cómo se programa esta CPU? Esto es posible usando FPGAs
 
-TODO
+Si con esta CPU, lograron que el apollo navegase hasta la luna, seguro que es posible usarlo para hacer un robot siguelíneas :-D
+
+## Qué es ACC
+
+El ACC es una **implementación simplificada del AGC**, en **Verilog**, y que se pueda **sintetizar en FPGAs libres**. No es una réplica exacta, ni incluye toda su funcionalidad ni todas sus intrucciones del AGC. La idea es que se pueda programar utilizando un **subconjunto de las instrucciones originales**, y que se pueda usar para **nuestros proyectos de makers**
 
 ## Historia
 TODO
