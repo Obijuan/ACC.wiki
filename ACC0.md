@@ -41,7 +41,7 @@ El diagrama de bloques del ACC0 se muestra en la siguiete figura:
 
 ## ACC0 en Icestudio
 
-El ACC0 está disponible para [Icesstudio](https://github.com/FPGAwars/icestudio), lo que permite ver todos sus componentes fácilmente y también sintetizarlo para las **FPGAs libres**. Se encuentra en el directorio [ACC0/hw/roadmap/10-ACC0](https://github.com/Obijuan/ACC/tree/master/hw/roadmap/10-ACC0)
+El ACC0 está disponible para [Icestudio 0.2](https://github.com/FPGAwars/icestudio), lo que permite ver todos sus componentes fácilmente y también sintetizarlo para las **FPGAs libres**. Se encuentra en el directorio [ACC0/hw/roadmap/10-ACC0](https://github.com/Obijuan/ACC/tree/master/hw/roadmap/10-ACC0)
 
 ![](https://github.com/Obijuan/ACC/raw/master/wiki/ACC0/ACC0-icestudio-screenshot.png)
 
