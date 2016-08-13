@@ -1,3 +1,5 @@
+![](https://github.com/Obijuan/ACC/raw/c3360f0fc293929ebe60d69839884587f5309207/wiki/ACC0/ACC0-chip-picture.png)
+
 # ACC0: Apollo CPU Core 0
 
 Toma de contacto. Empezamos nuestro viaje espacial
