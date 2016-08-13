@@ -14,6 +14,8 @@ Poner a punto las **herramientas software** para programar el ACC. Tener un prim
 
 El **bus de direcciones** del AGC es de **12 bits**, lo que permite direccionar hasta **4K**. El mapa de memoria se divide en **4 bloques de 1K**. De ellos, el bloque 0 es de memoria RAM y los 3 siguientes de memoria ROM. 
 
+![](https://github.com/Obijuan/ACC/raw/master/wiki/ACC0/AGC-basic-mamory-map.png)
+
 El tamaño de las **palabras** es de **16 bits**, aunque el bit más significativo contiene un **bit de paridad** para detectar errores, por lo que las instrucciones tienen un **tamaño efectivo de 15 bits**
 
 Al arrancar, el AGC empieza a ejecutar el código que se encuentra en la *dirección 0x800*  (ó 4000 en octal)
