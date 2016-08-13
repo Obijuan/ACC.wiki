@@ -18,7 +18,7 @@ El **bus de direcciones** del AGC es de **12 bits**, lo que permite direccionar 
 
 El tamaño de las **palabras** es de **16 bits**, aunque el bit más significativo contiene un **bit de paridad** para detectar errores, por lo que las instrucciones tienen un **tamaño efectivo de 15 bits**
 
-Al arrancar, el AGC empieza a ejecutar el código que se encuentra en la *dirección 0x800*  (ó 4000 en octal)
+Al arrancar, el AGC empieza a ejecutar el código que se encuentra en la **dirección 0x800**  (ó 4000 en octal)
 
 ## Descripción del ACC0
 
