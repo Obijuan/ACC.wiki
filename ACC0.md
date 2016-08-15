@@ -352,9 +352,32 @@ En este repositorio [VirtualAGC](https://github.com/avtobiff/virtualagc), ademá
 | Simulador   | [yaAGC](http://www.ibiblio.org/apollo/yaAGC.html) | Carga el código máquina del archivo **.bin** y lo simula (Esta herramienta es opcional. Se usa para aprender a programar en ensamblador del AGC)
 | Generador de ROM | [ACC0-rom](https://github.com/Obijuan/ACC/tree/master/tools/acc-rom) | Script en python desarrollado como parte del proyecto ACC, para **leer el archivo .bin** y generar el **fichero rom.list en formato Verilog**, para usarse en la **síntesis del ACC0**
 
-## Programa test.ags
+## Programa: test.ags
 
-TODO
+El primer programa que cargaremos en la ROM será el [test.ags](https://github.com/Obijuan/ACC/raw/master/hw/roadmap/10-ACC0/test.ags). Este programa en realidad no hace nada, salvo  **almacenar datos de 16bits en la memoria ROM**, a partir de la dirección **0x800** (4000 en octal)
+
+El ACC0 todavía **no ejecuta instrucciones**. Lo que hará será mostrar los 7 bits mas significativos de estos datos en los leds. Y mediante los **pulsadores SW1 y SW2** de la tarjeta Iezum, incrementaremos o decrementaremos la dirección del dato a visualizar
+
+```asm
+    #-- Direccion de arranque
+    SETLOC 4000
+
+    #-- Datos almacenados (en octal)
+    OCT 40000  #-- 1000000  Shown in leds
+    OCT 20000  #-- 0100000
+    OCT 10000  #-- 0010000
+    OCT 04000  #-- 0001000
+    OCT 02000  #-- 0000100
+    OCT 01000  #-- 0000010
+    OCT 00400  #-- 0000001
+    OCT 77777  #-- 1111111
+```
+
+La primera instrucción, **SETLOC 4000**, es una **directiva del ensamblador** para indicar que lo que viene a continuación se debe situar a partir de la dirección 4000 en octal. **SETLOC sólo admite como argumento direcciones en octal**
+
+Los **comentarios** se ponen colocando el **carácter #** delante del texto
+
+Para **definir datos** se usan las directivas **DEC y **OCT**. La primera es para almacenar un **número en decimal** y la segunda **en octal**. En el ejemplo test.ags se definen todos los datos en octal. Y en los comentarios está puesto en binario lo que se vería por los leds
 
 ## Instrucciones de uso
 
