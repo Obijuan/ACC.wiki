@@ -336,7 +336,9 @@ assign d7 = 1'b0;
 endmodule
 ```
 
-## Toolchain para el AGC
+## Toolchain para el ACC0
+
+El ACC0 usa la **misma toolchain que la del AGC**.
 
 TODO
 
