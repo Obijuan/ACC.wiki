@@ -342,6 +342,8 @@ El ACC0 usa la **misma toolchain que la del AGC**. Todas las instrucciones del e
 
 El ensamblador del AGC es el [YaYUL](http://www.ibiblio.org/apollo/yaYUL.html). Con esta herramienta se genera el **código máquina** de los programas [Colossus](http://www.ibiblio.org/apollo/Colossus.html), que controla el **módulo de Mando** y [Luminary](http://www.ibiblio.org/apollo/Luminary.html), para el **módulo lunar**. Ambos programas se encuentran disponibles en el [repositorio del AGC en github](https://github.com/chrislgarry/Apollo-11)
 
+En este repositorio [VirtualAGC](https://github.com/avtobiff/virtualagc), además del código, se encuentran **las fuentes de todas las herramientas**, así como un **emulador del AGC**
+
 ### Ensamblador yaYUL
 ### Generador de ROM
 ### Simulador 
