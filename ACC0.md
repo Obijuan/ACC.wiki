@@ -336,11 +336,10 @@ assign d7 = 1'b0;
 endmodule
 ```
 
-## Funcionamiento
+## Toolchain para el AGC
 
 TODO
 
-## Herramientas
 ### Ensamblador yaYUL
 ### Generador de ROM
 ### Simulador 
@@ -351,6 +350,12 @@ TODO
 
 TODO
 
+## Probando el ACC0
+
+TODO
+
 ## Sobre esta página
 
 [[https://github.com/Obijuan/ACC/raw/master/wiki/inkscape-logo.jpg|width=50px]]  Todas las figuras están hechas con la herramienta libre [Inkscape](https://inkscape.org). Las fuentes en SVG están disponibles [en este repositorio](https://github.com/Obijuan/ACC/tree/master/hw/roadmap/10-ACC0/doc)
+
+(**TODO**: Logo freecad)
