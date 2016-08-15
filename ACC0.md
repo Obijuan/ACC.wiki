@@ -386,6 +386,13 @@ TODO
 ## Probando el ACC0
 
 TODO
+## Compilando la toolchain del AGC
+
+### Linux
+
+### Windows
+
+### Mac
 
 ## Sobre esta página
 
