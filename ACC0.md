@@ -51,6 +51,37 @@ El ACC0 está disponible para [Icestudio 0.2](https://github.com/FPGAwars/icestu
 
 ## ACC0 en Verilog
 
+El **módulo printicpal** (_top entity_) es el **ACC0**. Además se han creado módulos con **prescaler**, **antirrebotes** y **memoria ROM**
+
+### Prescaler de N bits
+
+Este módulo se usa dentro del **antirrebotes** (debouncer-pulse) para generar una pausa de 5.5ms (N=16)
+
+```verilog
+//-- Prescaler N bits
+module prescaler(input wire clk_in,
+                 input wire ena,
+                 output wire clk_out);
+
+//-- Bits of the prescaler
+parameter N = 22;
+
+//-- N bits counter
+reg [N-1:0] count = 0;
+
+//-- The most significant bit is used as output
+assign clk_out = count[N-1];
+
+always @(posedge(clk_in)) begin
+  if (!ena)
+    count <= 0;
+  else
+    count <= count + 1;
+end
+endmodule /// prescaler
+
+```
+
 ## Funcionamiento
 
 TODO
