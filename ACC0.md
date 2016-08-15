@@ -51,7 +51,7 @@ El ACC0 está disponible para [Icestudio 0.2](https://github.com/FPGAwars/icestu
 
 ## ACC0 en Verilog
 
-El **módulo printicpal** (_top entity_) es el **ACC0**. Además se han creado módulos con **prescaler**, **antirrebotes** y **memoria ROM**
+El **módulo printicpal** (_top entity_) es el **ACC0**. Además se han creado módulos con **prescaler**, **antirrebotes** y **memoria ROM**. El código completo se encuentra en el [fichero ACC0.v en github](https://github.com/Obijuan/ACC/blob/master/hw/roadmap/10-ACC0/ACC0.v)
 
 ### Prescaler de N bits
 
