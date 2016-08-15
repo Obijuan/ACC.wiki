@@ -340,13 +340,15 @@ endmodule
 
 El ACC0 usa la **misma toolchain que la del AGC**. Todas las instrucciones del ensamblador del AGC se pueden consultar en [el manual del ensamblador del AGC](http://www.ibiblio.org/apollo/assembly_language_manual.html) (inglés)
 
-El ensamblador del AGC es el [YaYUL](http://www.ibiblio.org/apollo/yaYUL.html). Con esta herramienta se genera el **código máquina** de los programas [Colossus](http://www.ibiblio.org/apollo/Colossus.html), que controla el **módulo de Mando** y [Luminary](http://www.ibiblio.org/apollo/Luminary.html), para el **módulo lunar**. Ambos programas se encuentran disponibles en el [repositorio del AGC en github](https://github.com/chrislgarry/Apollo-11)
+El **ensamblador del AGC** es el [YaYUL](http://www.ibiblio.org/apollo/yaYUL.html). Con esta herramienta se genera el **código máquina** de los programas [Colossus](http://www.ibiblio.org/apollo/Colossus.html), que controla el **módulo de Mando** y [Luminary](http://www.ibiblio.org/apollo/Luminary.html), para el **módulo lunar**. Ambos programas se encuentran disponibles en el [repositorio del AGC en github](https://github.com/chrislgarry/Apollo-11)
 
 En este repositorio [VirtualAGC](https://github.com/avtobiff/virtualagc), además del código, se encuentran **las fuentes de todas las herramientas**, así como un **emulador del AGC**
 
-### Ensamblador yaYUL
-### Generador de ROM
-### Simulador 
+Las herramientas que usaremos para el ACC0 son:
+
+* **Ensamblador**: [aaYUL](http://www.ibiblio.org/apollo/yaYUL.html). Toma los archivos fuentes, en ensamblador del AGC, con extensión **.ags** y genera el **código máquina** en el archivo binario **.bin**
+* **Simulador consola**: [yaAGC](http://www.ibiblio.org/apollo/yaAGC.html). Carga el código máquina del archivo **.bin** y lo simula (Esta herramienta es opcional. Se usa para aprender a programar en ensamblador del AGC)
+* **Generador de ROM**: [ACC0-rom](https://github.com/Obijuan/ACC/tree/master/tools/acc-rom). Script en python desarrollado como parte del proyecto ACC, para **leer el archivo .bin** y generar el **fichero rom.list en formato Verilog**, para usarse en la **síntesis del ACC0**
 
 ## Programa test.ags
 
