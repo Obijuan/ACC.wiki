@@ -344,9 +344,15 @@ El **ensamblador del AGC** es el [YaYUL](http://www.ibiblio.org/apollo/yaYUL.htm
 
 En este repositorio [VirtualAGC](https://github.com/avtobiff/virtualagc), además del código, se encuentran **las fuentes de todas las herramientas**, así como un **emulador del AGC**
 
-Las herramientas que usaremos para el ACC0 son:
+**Las herramientas que usaremos para el ACC0 son**:
 
-* **Ensamblador**: [aaYUL](http://www.ibiblio.org/apollo/yaYUL.html). Toma los archivos fuentes, en ensamblador del AGC, con extensión **.ags** y genera el **código máquina** en el archivo binario **.bin**
+| Herramienta | Nombre  | Descripción
+|-------------|---------|------------
+| Ensamblador | [yaYUL](http://www.ibiblio.org/apollo/yaYUL.html) | Toma los archivos fuentes, en ensamblador del AGC, con extensión **.ags** y genera el **código máquina** en el archivo binario **.bin**
+| Simulador   | [yaAGC](http://www.ibiblio.org/apollo/yaAGC.html) | Carga el código máquina del archivo **.bin** y lo simula (Esta herramienta es opcional. Se usa para aprender a programar en ensamblador del AGC)
+| Generador de ROM | [ACC0-rom](https://github.com/Obijuan/ACC/tree/master/tools/acc-rom) | Script en python desarrollado como parte del proyecto ACC, para **leer el archivo .bin** y generar el **fichero rom.list en formato Verilog**, para usarse en la **síntesis del ACC0**
+
+* **Ensamblador**: [yaYUL](http://www.ibiblio.org/apollo/yaYUL.html). Toma los archivos fuentes, en ensamblador del AGC, con extensión **.ags** y genera el **código máquina** en el archivo binario **.bin**
 * **Simulador consola**: [yaAGC](http://www.ibiblio.org/apollo/yaAGC.html). Carga el código máquina del archivo **.bin** y lo simula (Esta herramienta es opcional. Se usa para aprender a programar en ensamblador del AGC)
 * **Generador de ROM**: [ACC0-rom](https://github.com/Obijuan/ACC/tree/master/tools/acc-rom). Script en python desarrollado como parte del proyecto ACC, para **leer el archivo .bin** y generar el **fichero rom.list en formato Verilog**, para usarse en la **síntesis del ACC0**
 
