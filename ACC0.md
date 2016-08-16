@@ -408,6 +408,17 @@ Descargar el icestudio desde [este enlace](https://github.com/FPGAwars/icestudio
 $ git clone https://github.com/Obijuan/ACC.git
 $ cd ACC/hw/roadmap/10-ACC0/
 ```
+### Ensamblar test.ags y generar la ROM
+
+TODO
+
+### Sintetizar y cargar en la FPGA
+
+TODO
+
+### Trabajando con el ACC0 en Verilog
+
+TODO
 
 ## Probando el ACC0
 
