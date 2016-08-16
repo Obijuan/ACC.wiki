@@ -381,9 +381,29 @@ Para **definir datos** se usan las directivas **DEC y **OCT**. La primera es par
 
 ## Instrucciones de uso
 
-* **Instalar la toolchain del AGS**
+### **Instalar la toolchain del AGS**
 
-La toolchain se puede compilar desde [este repositorio]()
+La toolchain se puede compilar desde [este repositorio](https://github.com/avtobiff/virtualagc)
+Para **Ubuntu 16.04**, la toolchain se ha precompilado:
+
+* Descargar el paquete [toolchain-AGC-linux_x86_64-1.tar.gz](https://github.com/Obijuan/ACC/releases/download/v0.1/toolchain-AGC-linux_x86_64-1.tar.gz)
+
+* Descomprimirlo, entrar en el directorio toolchain-AGC-linux_x86_64-1 y copiar los ficheros a /usr/local/bin
+
+```bash
+$ tar vzxf toolchain-AGC-linux_x86_64-1.tar.gz 
+toolchain-AGC-linux_x86_64-1/yaYUL
+toolchain-AGC-linux_x86_64-1/yaAGC
+toolchain-AGC-linux_x86_64-1/acc-rom.py
+toolchain-AGC-linux_x86_64-1/
+
+$ cd toolchain-AGC-linux_x86_64-1/
+
+$ sudo cp * /usr/local/bin/
+
+```
+
+
 
 ## Probando el ACC0
 
