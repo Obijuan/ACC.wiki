@@ -458,6 +458,6 @@ Si apretamos sucesivamente SW1, avanzaremos por la memoria. **Si apretamos SW2, 
 
 [[https://github.com/Obijuan/ACC/raw/master/wiki/inkscape-logo.jpg|width=50px]]  Todas las figuras están hechas con la herramienta libre [Inkscape](https://inkscape.org), en formato SVG
 
-[[https://github.com/Obijuan/ACC/raw/master/wiki/freecad-logo.jpeg|width=50px]] Las figuras 3D están hechas con la herramienta libre [FreeCAD](http://www.freecadweb.org/)
+[[https://github.com/Obijuan/ACC/raw/master/wiki/freecad-logo.jpg|width=50px]] Las figuras 3D están hechas con la herramienta libre [FreeCAD](http://www.freecadweb.org/)
 
-Las **fuentes** están **disponibles** [en este repositorio](https://github.com/Obijuan/ACC/tree/master/hw/roadmap/10-ACC0/doc)
+Las **fuentes** de todas las figuras están **disponibles** [en este repositorio](https://github.com/Obijuan/ACC/tree/master/hw/roadmap/10-ACC0/doc)
