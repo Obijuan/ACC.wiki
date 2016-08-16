@@ -452,7 +452,7 @@ Si apretamos el **pulsador SW1**, accedemos al contenido de la **siguiente posic
 
 Si apretamos sucesivamente SW1, avanzaremos por la memoria. **Si apretamos SW2, volveremos a la dirección anterior**. De esta forma, **con los botones SW1 y SW2 podremos "navegar" por la memoria ROM**, comprobando los bits más significativos de los datos cargados
 
-El funcionamiento se puede ver en este **vídeo** en youtube:
+El funcionamiento se puede ver en este **vídeo** en youtube (Pulsar en la imagen para ver):
 
 [![Click to see the youtube video](http://img.youtube.com/vi/VRBWb19pGfE/0.jpg)](https://www.youtube.com/watch?v=VRBWb19pGfE)
 
