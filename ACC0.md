@@ -444,15 +444,17 @@ $ apio upload
 
 Una vez configurada la FPGA de la Icezum, observaremos que en los leds de la icezum aparecerán los **7 bits más significativos del dato que se encuentra en la dirección 0x800** (4000 oct) de memoria. Si hemos usado el fichero test.ags original sin ninguna modificación, estará encendido sólo el led 6
 
-(Foto icezum con ACC0)
+![](https://github.com/Obijuan/ACC/raw/master/wiki/ACC0/ACC0-run-1.png)
 
 Si apretamos el **pulsador SW1**, accedemos al contenido de la **siguiente posición de memoria**, por lo que sólo se encenderá el led 5:
 
-(Foto icezum)
+![](https://github.com/Obijuan/ACC/raw/master/wiki/ACC0/ACC0-run-2.png)
 
 Si apretamos sucesivamente SW1, avanzaremos por la memoria. **Si apretamos SW2, volveremos a la dirección anterior**. De esta forma, **con los botones SW1 y SW2 podremos "navegar" por la memoria ROM**, comprobando los bits más significativos de los datos cargados
 
-(Vídeo)
+El funcionamiento se puede ver en este vídeo en youtube:
+
+TODO
 
 ## Sobre esta página
 
