@@ -402,7 +402,9 @@ $ cd toolchain-AGC-linux_x86_64-1/
 
 $ sudo cp * /usr/local/bin/
 ```
+### Descargar el icestudio
 
+Descargar el icestudio desde [este enlace](https://github.com/FPGAwars/icestudio/releases) y descomprimirlo
 
 
 ## Probando el ACC0
