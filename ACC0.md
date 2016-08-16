@@ -425,22 +425,34 @@ Ya lo tenemos listo para sintetizar el ACC0 y cargarlo en la FPGA
 
 ### Sintetizar y cargar en la FPGA
 
-TODO
+Arrancar el **icestudio** y cargar el proyecto **ACC0.ice**, pinchando en **File/Open Project**. Conectar la **tarjeta Icezum** al USB y dar a la opción **Tools/upload**. Se realizará la síntesis del ACC0 y se cargará en la FPGA. ¡Listo!
 
 ### Trabajando con el ACC0 en Verilog
 
-TODO
+El ACC0 también está disponible en Verilog, además del proyecto en icestudio. La síntesis y descarga la realizaremos utilizando Apio. Las fuentes se encuentran en el archivo **ACC0.v**
+
+* [Instalar apio](https://github.com/FPGAwars/apio/wiki#installation)
+* Para sintetizar y descargar ejecutar los siguientes comandos desde el directorio del ACC0:
+
+```
+$ apio clean
+$ apio upload
+``` 
+¡Listo!
 
 ## Probando el ACC0
 
-TODO
-## Compilando la toolchain del AGC
+Una vez configurada la FPGA de la Icezum, observaremos que en los leds de la icezum aparecerán los **7 bits más significativos del dato que se encuentra en la dirección 0x800** (4000 oct) de memoria. Si hemos usado el fichero test.ags original sin ninguna modificación, estará encendido sólo el led 6
 
-### Linux
+(Foto icezum con ACC0)
 
-### Windows
+Si apretamos el **pulsador SW1**, accedemos al contenido de la **siguiente posición de memoria**, por lo que sólo se encenderá el led 5:
 
-### Mac
+(Foto icezum)
+
+Si apretamos sucesivamente SW1, avanzaremos por la memoria. **Si apretamos SW2, volveremos a la dirección anterior**. De esta forma, **con los botones SW1 y SW2 podremos "navegar" por la memoria ROM**, comprobando los bits más significativos de los datos cargados
+
+(Vídeo)
 
 ## Sobre esta página
 
