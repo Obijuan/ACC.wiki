@@ -381,7 +381,9 @@ Para **definir datos** se usan las directivas **DEC y **OCT**. La primera es par
 
 ## Instrucciones de uso
 
-TODO
+* **Instalar la toolchain del AGS**
+
+La toolchain se puede compilar desde [este repositorio]()
 
 ## Probando el ACC0
 
