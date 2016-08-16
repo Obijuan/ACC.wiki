@@ -410,7 +410,7 @@ $ cd ACC/hw/roadmap/10-ACC0/
 ```
 ### Ensamblar test.ags y generar la ROM
 
-Editar el fichero *test.ags* y poner los datos que se quieran (o dejar los que vienen por defecto). Una vez grabado el fichero, lo ensamblamos así:
+Editar el fichero **test.ags** y poner los datos que se quieran (o dejar los que vienen por defecto). Una vez grabado el fichero, lo ensamblamos así:
 
 ```
 $ yaYUL test.ags
@@ -418,7 +418,7 @@ $ yaYUL test.ags
 Se crea el fichero **test.ags.bin** con el código máquina. Ahora generamos el fichero *rom.list* en formato verilog:
 
 ```
-$ rom-acc test.ags.bin
+$ acc-rom.py test.ags.bin
 ```
 
 Ya lo tenemos listo para sintetizar el ACC0 y cargarlo en la FPGA
