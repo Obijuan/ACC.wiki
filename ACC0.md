@@ -393,10 +393,6 @@ Para **Ubuntu 16.04**, la toolchain se ha precompilado:
 
 ```bash
 $ tar vzxf toolchain-AGC-linux_x86_64-1.tar.gz 
-toolchain-AGC-linux_x86_64-1/yaYUL
-toolchain-AGC-linux_x86_64-1/yaAGC
-toolchain-AGC-linux_x86_64-1/acc-rom.py
-toolchain-AGC-linux_x86_64-1/
 
 $ cd toolchain-AGC-linux_x86_64-1/
 
@@ -406,6 +402,12 @@ $ sudo cp * /usr/local/bin/
 
 Descargar el icestudio desde [este enlace](https://github.com/FPGAwars/icestudio/releases) y descomprimirlo
 
+### Descargar o clonar el repo del ACC y entrar en el directorio del ACC0
+
+```bash
+$ git clone https://github.com/Obijuan/ACC.git
+$ cd ACC/hw/roadmap/10-ACC0/
+```
 
 ## Probando el ACC0
 
