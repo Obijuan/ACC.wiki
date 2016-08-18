@@ -22,7 +22,7 @@ TODO
 
 El diagrama de bloques del ACC1 se muestra en la siguiete figura:
 
-![]()
+![](https://github.com/Obijuan/ACC/raw/master/wiki/ACC1/ACC1-diagram.png)
 
 ## ACC1 en Icestudio
 TODO
