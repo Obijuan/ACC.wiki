@@ -20,7 +20,7 @@ TODO
 
 ### Diagrama de bloques
 
-El diagrama de bloques del ACC1 se muestra en la siguiete figura:
+El diagrama de bloques del ACC1 se muestra en la siguiente figura:
 
 ![](https://github.com/Obijuan/ACC/raw/master/wiki/ACC1/ACC1-diagram.png)
 
