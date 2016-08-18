@@ -1,4 +1,4 @@
-![]()
+![](https://github.com/Obijuan/ACC/raw/master/wiki/ACC1/ACC1-chip.png)
 
 # ACC1: Apollo CPU Core 1
 
