@@ -31,7 +31,7 @@ Iremos implementando el ACC poco a poco, mediante versiones simplificadas que no
 | Documentación ACC   |  Descripción
 |---------------------|--------------
 |  [ACC0](https://github.com/Obijuan/ACC/wiki/ACC0) | Versión "Hola Mundo". Memoria ROM de 2K con registro S para su direccionamiento y Registro G (15 bits) para lectura de instrucciones
-|  ACC1   |  Por definir
+|  [ACC1](https://github.com/Obijuan/ACC/wiki/ACC1)   |  Unidad de control que le permite ejecutar las instrucciones TCF (salto incondicional) y NOOP (no operación). Modo de ejecución automático y manual, seleccionable mediante pulsador
 
 ## Historia
 TODO
