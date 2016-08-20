@@ -31,7 +31,7 @@ En las siguientes tablas se resumen las **instrucciones** y **directivas** del e
 | Nombre       |  Descripción   |  Ejemplo 
 |--------------|----------------|--------------
 | **SETLOC**  k12 | Establecer la dirección de la siguiente instrucción. k12 es una dirección de 12 bits en **octal** | _SETLOC_ 4000 
-| **OCT**    | Definir un dato de 15 bits, en octal  | val _OCT_ 67705 
+| **OCT** k15   | Definir un dato de 15 bits, en octal. Para que se almacene en memoria  | _OCT_ 67705 
 
 
 ### Instrucciones
