@@ -33,8 +33,13 @@ En las siguientes tablas se resumen las **instrucciones** y **directivas** del e
 | **SETLOC**  k12 | Establecer la dirección de la siguiente instrucción. k12 es una dirección de 12 bits en **octal** | _SETLOC_ 4000 
 | **OCT** k15   | Definir un dato de 15 bits, en octal. Para que se almacene en memoria  | _OCT_ 67705 
 
+La directiva **SETLOC** la usamos para indicar la dirección de comienzo del programa, que siempre es la 4000 en octal (0x800). La directiva **OCT** nos permite definir datos que se quedan almacenados en la memoria ROM
 
 ### Instrucciones
+
+| Nombre  | Opcode | Descripción | Ejemplo | Código máquina ej. (octal)
+|---------|--------|-------------|---------|-------------------
+| **TCF** k12 | 1      | Salto incondicional a la dirección k12 | _TCF_ loop | 10000 + loop
 
 ## Descripción del ACC1
 TODO
