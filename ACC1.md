@@ -40,6 +40,7 @@ La directiva **SETLOC** la usamos para indicar la dirección de comienzo del pro
 | Nombre  | Opcode | Descripción | Ejemplo | Código máquina ej. (octal)
 |---------|--------|-------------|---------|-------------------
 | **TCF** k12 | 1      | Salto incondicional a la dirección k12 | _TCF_ loop | 10000 + loop
+| **NOOP** | 1         | No hacer nada. Sólo se consumen ciclos de reloj | NOOP | 10000 + dir_act + 1
 
 ## Descripción del ACC1
 TODO
