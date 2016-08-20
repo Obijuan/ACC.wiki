@@ -13,7 +13,8 @@ Con el **pulsador SW2** se cambia de un modo a otro. El **modo actual** se indic
 
 ## Objetivos
 
-TODO
+* Tener un **core mínimo** que pueda ejecutar su **primer programa** (un bucle infinito que no hace nada todavía)
+* Aprender el **formato de las instrucciones** del AGC
 
 ## Teoría: Formato de instrucciones
 
