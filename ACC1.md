@@ -30,7 +30,7 @@ En las siguientes tablas se resumen las **instrucciones** y **directivas** del e
 
 | Nombre       |  Descripción   |  Ejemplo 
 |--------------|----------------|--------------
-| **SETLOC  k12 ** | Establecer la dirección de la siguiente instrucción. K12 es una dirección de 12 bits en **octal** | SETLOC 4000 
+| *SETLOC  k12* | Establecer la dirección de la siguiente instrucción. K12 es una dirección de 12 bits en **octal** | SETLOC 4000 
 
 
 ### Instrucciones
