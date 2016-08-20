@@ -16,12 +16,24 @@ Con el **pulsador SW2** se cambia de un modo a otro. El **modo actual** se indic
 * Tener un **core mínimo** que pueda ejecutar su **primer programa** (un bucle infinito que no hace nada todavía)
 * Aprender el **formato de las instrucciones** del AGC
 
-## Teoría: Formato de instrucciones
+## Formato de instrucciones
 
-TODO
+Las **instrucciones del AGC tiene 15 bits**. El formato principal  de las instrucciones está formado por dos campos. Los 3 bits más significativos contienen el **código de operación** (_opcode_) que determina qué instrucción es. Los 12 siguientes almacenan la **dirección de memoria** sobre la que actúa la instrucción
 
-## Resumen de instrucciones y directivas hasta el momento
-TODO
+![](https://github.com/Obijuan/ACC/raw/master/wiki/ACC1/ACC1-instruction-format.png)
+
+## Resumen de instrucciones y directivas del ACC1
+
+En las siguientes tablas se resumen las **instrucciones** y **directivas** del ensamblador que podemos usar con el **ACC1**. Según vayamos avanzando en los siguientes cpus (ACC2, ACC3, etc) la iremos ampliando
+
+### Directivas del ensamblador
+
+| Nombre       |  Descripción   |  Ejemplo 
+|--------------|----------------|--------------
+| **SETLOC  k12 ** | Establecer la dirección de la siguiente instrucción. K12 es una dirección de 12 bits en **octal** | SETLOC 4000 
+
+
+### Instrucciones
 
 ## Descripción del ACC1
 TODO
