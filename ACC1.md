@@ -42,6 +42,12 @@ La directiva **SETLOC** la usamos para indicar la dirección de comienzo del pro
 | **TCF** k12 | 1      | Salto incondicional a la dirección k12 | _TCF_ loop | 10000 + loop
 | **NOOP** | 1         | No hacer nada. Sólo se consumen ciclos de reloj | NOOP | 10000 + dir_act + 1
 
+La instrucción **TCF** (_Transfer Control Fixed_) realiza un **salto** a la dirección indicada, y continúa ejecutando las instrucciones que hay a partir de esa dirección. 
+
+La instrucción **NOOP** no hace nada, salvo **consumir ciclos de cpu**. Luego se continúa con la ejecución de la siguiente instrucción. La instrucción NOOP es en realidad la misma que TCF. Lo que se hace es un salto a la siguiente dirección. Si noop se encuentra en la 4000 (en octal), sería equivalente a la instrucción TCF 4001.
+
+Es el ensamblador es que realiza esta sustitución, por lo que la CPU sólo tiene implementada TCF
+
 ## Descripción del ACC1
 TODO
 
