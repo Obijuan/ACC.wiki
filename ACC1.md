@@ -57,7 +57,20 @@ El diagrama de bloques del ACC1 se muestra en la siguiente figura:
 
 ![](https://github.com/Obijuan/ACC/raw/master/wiki/ACC1/ACC1-diagram.png)
 
+### Ruta de datos
+
+TODO
+
+### Unidad de control
+
+TODO
+
+### Modos de funcionamiento
+
+TODO
+
 ## ACC1 en Icestudio
+
 El ACC1 en Icetudio se encuentra en el fichero **ACC1.ice**. Una vez abierto, tiene este aspecto:
 
 ![](https://github.com/Obijuan/ACC/raw/master/wiki/ACC1/ACC1-icestudio-main.png)
@@ -66,11 +79,6 @@ El **módulo MEM** contiene la **memoria ROM** y los **registros S y G**:
 
 ![](https://github.com/Obijuan/ACC/raw/master/wiki/ACC1/ACC1-icestudio-mem.png)
 
-### Ruta de datos
-
-### Unidad de control
-
-### Modos de funcionamiento
 
 ## ACC1 en Verilog
 
