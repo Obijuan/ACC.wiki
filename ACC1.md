@@ -7,7 +7,7 @@ Ejecutando la primera instrucción
 ## Introducción
 Partimos del [ACC0](https://github.com/Obijuan/ACC/wiki/ACC0), que almacena instrucciones en la **memoria ROM** y las muestra por los leds. Le añadimos una **unidad de control** para generar las **señales de control** necesarias para ejecutar una instrucción: **TCF**, que hace un salto incondicional. 
 
-Además, el ACC1 tiene dos **modos de funcionamiento**. En el **modo manual** las instrucciones se ejecutan cada vez que se aprieta el **pulsador SW1**. En el **modo automático**, se ejecutan de forma **temporizada** (cada 350ms por defecto), para poder ver en los leds lo que va ocurriendo.
+Además, el **ACC1** tiene dos **modos de funcionamiento**. En el **modo manual** las instrucciones se ejecutan cada vez que se aprieta el **pulsador SW1**. En el **modo automático**, se ejecutan de forma **temporizada** (cada 350ms por defecto), para poder ver en los leds lo que va ocurriendo.
 
 Con el **pulsador SW2** se cambia de un modo a otro. El **modo actual** se indica por el **LED7**
 
