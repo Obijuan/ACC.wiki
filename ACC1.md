@@ -66,6 +66,12 @@ El **módulo MEM** contiene la **memoria ROM** y los **registros S y G**:
 
 ![](https://github.com/Obijuan/ACC/raw/master/wiki/ACC1/ACC1-icestudio-mem.png)
 
+### Ruta de datos
+
+### Unidad de control
+
+### Modos de funcionamiento
+
 ## ACC1 en Verilog
 
 TODO
