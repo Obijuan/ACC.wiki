@@ -20,6 +20,9 @@ Con el **pulsador SW2** se cambia de un modo a otro. El **modo actual** se indic
 
 TODO
 
+## Resumen de instrucciones y directivas hasta el momento
+TODO
+
 ## Descripción del ACC1
 TODO
 
