@@ -80,14 +80,12 @@ La unidad de control tiene una **entrada** (_next_) **para indicar cuándo pasar
 
 ### Unidad de control
 
-El **ACC1** es un ACC0 al que se le ha añadido una **unidad de control** que genera 3 señales de control:
+TODO: Dibujo
+
+La **unidad de control** que genera 3 señales de control:
 * **WG**: Escritura en el registro G (para almacenar la instrucción leída de memoria)
 * **WS**: Escritura en el registro S (Para leer la instrucción de la dirección indicada)
 * **INCS**: Incrementar el registro S para leer la instrucción de la siguiente dirección
-
-### Modos de funcionamiento
-
-TODO
 
 ## ACC1 en Icestudio
 
