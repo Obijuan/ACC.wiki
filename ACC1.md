@@ -97,7 +97,13 @@ La unidad de control se implementa mediante una **máquina de estados**
 
 ### Diagrama de estados
 
-TODO
+![](https://github.com/Obijuan/ACC/raw/master/wiki/ACC1/ACC1-control-unit-fsm.png)
+
+La unidad de control tiene 4 estados. Por defecto, todas las señales de control están a 0. Inicialmente, en el estado de **Fetch**, el registro S está direccionando la memoria. En el siguiente cíclo de reloj se pasa al estado **READ_OP**, donde los datos ya están listos y se activa **la señal WG** para capturarlos en el **registro G**. En paralelo, se genera **la señal INCS** para incrementar la dirección actual y apuntar a la siguiente instrucción
+
+En el siguiente ciclo se pasa al estado de **EXEC0** para ejecutar la intrucción. Si se trata de la **instrucción TCF**, se emite la **señal WS** para almacenar la nueva dirección desde donde leer la siguiente instrucción. Para el resto de instrucciones no se emite ninguna señal de control y se pasa al siguiente estado.
+
+El último estado es **WAIT**. El controlador se queda esperando a que se active la **señal next** que indica cuándo pasar a la siguiente instrucción (e iniciar un ciclo nuevo). Esta señal viene o bien del pulador SW1 o bien del temporizador de 350ms. Cuando se activa next, se comienza un **ciclo nuevo** pasando a **FETCH** para leer la nueva instrucción
 
 ## ACC1 en Icestudio
 
