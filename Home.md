@@ -20,7 +20,7 @@ El **ordenador de navegación** del [Apollo XI](https://es.wikipedia.org/wiki/Ap
 
 ## Qué es ACC
 
-El ACC (Apollo CPU Core) es una **implementación simplificada del AGC**, en **Verilog**, y que se pueda **sintetizar en FPGAs libres**. No es una réplica exacta, ni incluye toda su funcionalidad ni todas sus intrucciones del AGC. La idea es que se pueda programar utilizando un **subconjunto de las instrucciones originales**, y que se pueda usar para **nuestros proyectos de makers**
+El ACC (Apollo CPU Core) es una **implementación simplificada del AGC**, en **Verilog**, y que se pueda **sintetizar en FPGAs libres**. No es una réplica exacta, ni incluye toda su funcionalidad ni todas sus intrucciones. La idea es que se pueda programar utilizando un **subconjunto de las instrucciones originales**, y que se pueda usar para **nuestros proyectos de makers**
 
 El ACC en realidad es un **microcontrolador**: contiene en su interior la CPU, la memoria y algunos periféricos
 
@@ -32,6 +32,9 @@ Iremos implementando el ACC poco a poco, mediante versiones simplificadas que no
 |---------------------|--------------
 |  [ACC0](https://github.com/Obijuan/ACC/wiki/ACC0) | Versión "Hola Mundo". Memoria **ROM de 2K** con **registro S** para su direccionamiento y **Registro G** (15 bits) para lectura de instrucciones
 |  [ACC1](https://github.com/Obijuan/ACC/wiki/ACC1)   |  **Unidad de control** que le permite ejecutar las instrucciones **TCF** (salto incondicional) y **NOOP** (no operación). Modo de ejecución automático y manual, seleccionable mediante pulsador
+|  ACC2  | Por definir
+|  ACC3  | Por definir
+|  ACC4  | Por definir
 
 ## Historia
 TODO
