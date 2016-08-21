@@ -80,12 +80,24 @@ La unidad de control tiene una **entrada** (_next_) **para indicar cuándo pasar
 
 ### Unidad de control
 
-TODO: Dibujo
+![](https://github.com/Obijuan/ACC/raw/master/wiki/ACC1/ACC1-control-unit-1.png)
 
-La **unidad de control** que genera 3 señales de control:
+La unidad de control tiene **2 entradas**:
+
+* **opcode**: Los 3 bits que indican de qué instrucción se trata
+* **next**: Indica cuándo se puede pasar a ejecutar la siguiente instrucción. Según el modo de funcionamiento, esta señal proviene bien del pulsador SW1 o bien de un temporizador
+
+A partir de estas entradas, y del estado del controlador, genera las **3 señales de control**:
+
 * **WG**: Escritura en el registro G (para almacenar la instrucción leída de memoria)
 * **WS**: Escritura en el registro S (Para leer la instrucción de la dirección indicada)
 * **INCS**: Incrementar el registro S para leer la instrucción de la siguiente dirección
+
+La unidad de control se implementa mediante una **máquina de estados**
+
+### Diagrama de estados
+
+TODO
 
 ## ACC1 en Icestudio
 
