@@ -52,8 +52,7 @@ Es el ensamblador es que realiza esta sustitución, por lo que la CPU sólo tien
 
 **ACC1 = ACC0 + Unidad de control + Modo automático**
 
-El ACC1 es un ACC0 al que se le ha añadido una **unidad de control** que genera 3 señales de control:
-* s
+El ACC1 está dividido en la **ruta de datos** y la **unidad de control**
 
 ### Diagrama de bloques
 
@@ -63,11 +62,28 @@ El diagrama de bloques del ACC1 se muestra en la siguiente figura:
 
 ### Ruta de datos
 
-TODO
+Se divide en dos partes. Una es la que permite **acceder a memoria y leer las instrucciones**. La otra es la que **implementa los modos de funcionamiento**
+
+#### Acceso a memoria y lectura de instrucciones
+
+Es similar a la del ACC0 salvo que la señal de **load** del **registro G** se controla con **la señal WG** proveniente de la unidad de control, y el **registro S** tiene una señal de **load** conectada a la **señal de control WS**.
+
+Es la señal WS la que permite cargar S con un valor nuevo, y empezar a leer instrucciones desde otra dirección de memoria. Es decir, la señal de control WS es la que permite implementar la instrucción de salto TCF.
+
+La **salida del registro G **está conectada a los **leds** (los 7 bits más significativos, igual que en el ACC0) para poder ver la instrucción que se está ejecutando o el dato al macenado. Además, los 12 bits de menor peso, correspondientes al **campo dirección** de la instrucción se llevan hasta el registro S, para cargar la nueva dirección si la instrucción es TCF. Los 3 bits de mayor peso (**campo opcode**) se introducen en la **unidad de control** para que ésta sepa **qué instrucción se tiene que ejecutar**. Si es TCF, se emite la señal WS para cargar la dirección del salto en el registro S. Si es otra intrucción, **se ignorará y se pasará a la siguiente**
+
+#### Implementación de los modos de funcionamiento
+
+Se usa un **flip-flop tipo T** para almacenar el **modo de funcionamiento**: 0-Automático y 1-Manual. Este flip-flop se cambia de estado al apretar el **pulsador SW2**
+
+La unidad de control tiene una **entrada** (_next_) **para indicar cuándo pasar a la siguiente instrucción**. Por ella se introduce bien la **señal manual** proveniente del **pulsador SW1** o la **señal de un temporizador** que emite un pulso cada 350ms (por defecto). Un **multiplexor 2 a 1** selecciona una u otra señal según el **modo actual**
 
 ### Unidad de control
 
-TODO
+El **ACC1** es un ACC0 al que se le ha añadido una **unidad de control** que genera 3 señales de control:
+* **WG**: Escritura en el registro G (para almacenar la instrucción leída de memoria)
+* **WS**: Escritura en el registro S (Para leer la instrucción de la dirección indicada)
+* **INCS**: Incrementar el registro S para leer la instrucción de la siguiente dirección
 
 ### Modos de funcionamiento
 
