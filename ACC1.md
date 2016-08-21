@@ -49,7 +49,11 @@ La instrucción **NOOP** no hace nada, salvo **consumir ciclos de cpu**. Luego s
 Es el ensamblador es que realiza esta sustitución, por lo que la CPU sólo tiene implementada TCF
 
 ## Descripción del ACC1
-TODO
+
+**ACC1 = ACC0 + Unidad de control + Modo automático**
+
+El ACC1 es un ACC0 al que se le ha añadido una **unidad de control** que genera 3 señales de control:
+* s
 
 ### Diagrama de bloques
 
