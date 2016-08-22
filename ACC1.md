@@ -453,6 +453,12 @@ loop8	TCF loop1    #-- 0001000
 
 ### test2.ags
 
+### Ensamblado y generación de la rom
+TODO
+
+### Simulación con yaAGS
+TODO
+
 ## Probando el ACC1
 
 ### Vídeo
