@@ -413,6 +413,7 @@ $ git clone https://github.com/avtobiff/virtualagc.git
 
 ```
 $ cd virtualagc/yaYUL/
+$ sudo apt install libreadline6-dev
 $ make
 ```
 Esto nos generará el ejecutable **yaYUL**
