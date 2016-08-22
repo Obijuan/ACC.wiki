@@ -459,22 +459,36 @@ Si modificamos el programa y cambiamos el salto a _loop2_ (en vez de a loop1), v
 
 ### test2.ags
 
-```asm
-	SETLOC 4000
+Este es un programa de prueba para **comprobar que la instrucción NOOP funciona**. Esta instrucción en realidad es una instrucción TCF a la siguiente instrucción en memoria
 
-	NOOP
-	NOOP
-loop	OCT 63400
-	NOOP
-	OCT 77777
-	TCF loop
+```asm
+        SETLOC 4000
+        NOOP
+        NOOP
+loop    OCT 63400
+        NOOP
+        OCT 77777
+        TCF loop
 ```
+Inicialmente se ejecutan dos instrucciones NOOP seguidas y luego se entra en un bucle infinito donde hay un NOOP y dos datos. Se puede ver que **el código de operación de NOOP y TCF LOOP es el mismo**
+
+### test3.ags
+TODO
 
 ### Ensamblado y generación de la rom
-TODO
+Los programas se ensamblan igual que hicimos con el ACC0. Por ejemplo, para ensamblar **test1.ags** y generar el fichero **rom.list** con el código máquina ejecutamos:
+
+```bash
+$ yaYUL test1.ags
+[...]
+$ acc-rom.py test1.ags.bin
+[...]
+```
+Ahora ya podemos sintetizar y cargar el ACC1 (bien usando **apio** en la línea de comandos o bien **icestudio** gráficamente)
+
 
 ### Simulación con yaAGS
-TODO
+
 
 ## Probando el ACC1
 
