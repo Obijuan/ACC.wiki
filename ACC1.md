@@ -436,6 +436,8 @@ localparam AUTOMATIC_MODE_SPEED = MEDIUM;
 
 ### test1.ags
 
+Este programa **almacena datos** a patir de la dirección de arranque 4000 (en octal) y al final realiza un **salto a la dirección inicial** (40000), definida por la etiqueta _loop1_. 
+
 ```asm
 	SETLOC 4000
 
@@ -450,6 +452,10 @@ loop7	OCT 77400  #-- 111 1111
 	#-- Change the TCF destination jump for testing: loop1, loop2, loop3...
 loop8	TCF loop1    #-- 0001000
 ```
+
+El ACC1 lee la primera palabra y muestra los 7 bits más significativos por los leds. Como es una instrucción no conocida, no se ejecuta nada, y se pasa a la siguiente. Se hace así con todos los datos hasta llegar a la instrucción **TCF loop1**, que realiza un salto a la dirección inicial, por lo que la secuencia se vuelve a repetir
+
+Si modificamos el programa y cambiamos el salto a _loop2_ (en vez de a loop1), veremos cómo la segunda vez la secuencia comienza por ese valor. Esto lo hacemos para comprobar que efectivamente la instrucción de salto funciona correctamente
 
 ### test2.ags
 
