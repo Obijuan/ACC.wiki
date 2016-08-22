@@ -473,7 +473,19 @@ loop    OCT 63400
 Inicialmente se ejecutan dos instrucciones NOOP seguidas y luego se entra en un bucle infinito donde hay un NOOP y dos datos. Se puede ver que **el código de operación de NOOP y TCF LOOP es el mismo**
 
 ### test3.ags
-TODO
+
+Este es **el primer programa que se puede ejecutar en un AGC real**. En nuestro caso lo podremos ejecutar en el ACC1 y simularlo en un AGC virtual con la herramienta yaAGC
+
+```asm
+       SETLOC 4000  
+
+loop   NOOP
+       TCF loop
+```
+
+**Los anteriores no se pueden simular**, porque se incluyen datos (con OCT) que el procesador lee como instrucciones, y por tanto tendrá un comportamiento extraño si se ejecutan. En el ACC1 se ejecutan correctamente porque se ignoran.
+
+Sin embargo, **test3.ags sí lo podemos simular**. Al ejecutarlo en el ACC1 veremos que siempre se quedan encendidos los leds 3 y 4 (Ya que los 7 bits más significativos de NOOP y TCF loop son iguales). Por eso hemos usado los ejemplo test1.ags y test2.ags, para poder ver actividad en los leds.
 
 ### Ensamblado y generación de la rom
 Los programas se ensamblan igual que hicimos con el ACC0. Por ejemplo, para ensamblar **test1.ags** y generar el fichero **rom.list** con el código máquina ejecutamos:
@@ -486,9 +498,81 @@ $ acc-rom.py test1.ags.bin
 ```
 Ahora ya podemos sintetizar y cargar el ACC1 (bien usando **apio** en la línea de comandos o bien **icestudio** gráficamente)
 
-
 ### Simulación con yaAGS
 
+El ejemplo **test3.ags** lo podemos simular con la herramienta **yaAGC **. El simulador nos será muy útil para comprobar **que nuestros programas hacen lo que queremos que hagan**, antes de probarlos en el ACC sintetizado
+
+**Para simular test3.ags seguimos los siguentes pasos**:
+
+```bash
+$ yaYUL test3.ags
+[...]
+$ $ yaAGC --exec=test3.ags.bin
+Apollo Guidance Computer simulation, ver. , built Aug  8 2016 10:58:50
+Copyright (C) 2003-2009 Ronald S. Burkey, Onno Hommes.
+yaAGC is free software, covered by the GNU General Public License, and you are
+welcome to change it and/or distribute copies of it under certain conditions.
+Refer to http://www.ibiblio.org/apollo/index.html for additional information.
+(agc) 
+
+```
+Tras ejecutar YaAGC aparece el prompt _(agc)_ donde podemos **escribir comandos para simular**
+
+Todos los comandos se pueden listar con el comando **help all**.
+
+Nosotros usaremos los siguientes:
+
+* **Mostrar el programa que estamos simulando**:
+
+```
+(agc) list 1
+1	# -- Hello world example that can be both: executed in ACC1 and 
+2	# -- simulated in yaAGC
+3	# -- The program is just an infinite loop that do nothing
+4	# -- To assemble: ./yaYUL test3.ags
+5	# -- To simulate: ./yaAGC  --exec=test3.ags.bin
+6	
+7		SETLOC 4000  
+8	
+9	loop	NOOP
+10		TCF loop
+```
+
+* **Simular la primera instrucción**:
+
+Introducimos el **comando step** y el AGC ejecutará la primera instrucción (NOOP) y luego nos mostrará la siguiente instrucción
+
+```
+(agc) step
+loop () at test3.ags:10
+10		TCF loop
+```
+
+* **Simular la siguiente instrucción**:
+
+Si introducimos de nuevo **step**, se ejecuta la instrucción de salto (TCF) y vemos que la siguiente instrucción es otra vez el NOOP de la línea 9:
+
+```
+(agc) step
+9	loop	NOOP
+(agc)
+```
+
+* **Simulando el resto de instrucciones**:
+
+Como está en un bucle infinito, siempre se ejecutarán las instrucciones de la línea 9 y 10
+
+```
+(agc) step
+10		TCF loop
+(agc) step
+9	loop	NOOP
+(agc) step
+10		TCF loop
+(agc) step
+9	loop	NOOP
+[...]
+```
 
 ## Probando el ACC1
 
