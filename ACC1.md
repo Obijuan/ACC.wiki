@@ -639,7 +639,7 @@ Si volvemos a **apretar SW2**, pasaremos de nuevo al **modo manual**.
 
 ### Vídeo
 
-La demostración del funcionamiento del ACC1 en la Icezum Alhambra se puede ver en este vídeo de youtube:
+La demostración del funcionamiento del **ACC1** en la **Icezum Alhambra** se puede ver en este **vídeo de youtube**:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/zTbuLkXq_dY/0.jpg)](https://www.youtube.com/watch?v=zTbuLkXq_dY)
 
