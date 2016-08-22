@@ -458,6 +458,12 @@ El funcionamiento se puede ver en este **vídeo** en youtube (Pulsar en la image
 
 [![Click to see the youtube video](http://img.youtube.com/vi/VRBWb19pGfE/0.jpg)](https://www.youtube.com/watch?v=VRBWb19pGfE)
 
+## Ejercicios propuestos
+
+1. **Ensamblar el programa test.ags**, sintetizar el ACC0 (con apio o icestudio) y cargarlo en la FPGA. Comprobar que funciona correctamente
+
+2. **Crear un programa en ensamblador** que tenga almacenados los datos necesarios para que por los leds aparezca una cuenta binaria desde 0 a 15. Sintetizar el ACC0, cargarlo en la FPGA y comprobar que funciona correctamente
+
 ## Sobre esta página
 
 [[https://github.com/Obijuan/ACC/raw/master/wiki/inkscape-logo.jpg|width=50px]]  Todas las figuras están hechas con la herramienta libre [Inkscape](https://inkscape.org), en formato SVG
