@@ -406,8 +406,20 @@ Por defecto, el ACC1 está configurado en modo manual. Arranca en el estado de e
 //-- Initial G-reg value (shown in leds initially)
 localparam G_INIT = 15'hAA00;
 ```
-
 Podemos cambiar este valor para que se enciendan los leds que queramos (ej. todos: 0x7F00, ninguno: 0x0000, etc)
+
+* **Configurar Modo de funcionamiento por defecto**
+
+Por defecto, **el ACC1 está en modo manual**. Esto se controla con la constante **DEFAULT_MODE**:
+
+```verilog
+//-- Default mode configuration (Uncomment one of the options)
+//localparam DEFAULT_MODE = AUTOMATIC_MODE;
+localparam DEFAULT_MODE = MANUAL_MODE;
+```
+
+Si le asignamos el valor **AUTOMATIC_MODE**, al arrancar entrará directamente en modo automático
+
 
 ## Programas de pruebas
 
