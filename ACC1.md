@@ -118,7 +118,7 @@ El **módulo MEM** contiene la **memoria ROM** y los **registros S y G**:
 
 ## ACC1 en Verilog
 
-El módulo principal es el ACC1
+El módulo principal es el ACC1. El resto son los mismos que los usados en el ACC0
 
 ```verilog
 module ACC1 (
@@ -392,8 +392,15 @@ always @(*) begin
 end
 
 endmodule
-
 ```
+
+### Configuraciones
+
+En el **código Verilog** hay una serie de constantes que se pueden cambiar para **configurar el ACC1**
+
+* **Configuración del valor inicial del registro G**
+
+TODO
 
 ## Programas de pruebas
 
