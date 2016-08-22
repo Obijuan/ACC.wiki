@@ -120,14 +120,6 @@ El **módulo MEM** contiene la **memoria ROM** y los **registros S y G**:
 
 El módulo principal es el ACC1
 
-## Programas de pruebas
-
-### test1.ags
-
-### test2.ags
-
-## Probando el ACC1
-
 ```verilog
 module ACC1 (
     input wire clk,       //-- System clock
@@ -402,6 +394,14 @@ end
 endmodule
 
 ```
+
+## Programas de pruebas
+
+### test1.ags
+
+### test2.ags
+
+## Probando el ACC1
 
 ### Vídeo
 
