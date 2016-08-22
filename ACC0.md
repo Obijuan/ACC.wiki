@@ -440,6 +440,14 @@ $ apio upload
 ``` 
 ¡Listo!
 
+## Compilando la toolchain del AGC
+
+El ensamblador **yaYUL** y el simulador **yaAGC** están ya compilados para ubuntu 16.04. Para usarlo en otros sistemas, puede ser necesario compilarlo. El proceso depende de la plataforma usada:
+
+### Compilando en Linux
+
+TODO
+
 ## Probando el ACC0
 
 Una vez configurada la FPGA de la Icezum, observaremos que en los leds de la icezum aparecerán los **7 bits más significativos del dato que se encuentra en la dirección 0x800** (4000 oct) de memoria. Si hemos usado el fichero test.ags original sin ninguna modificación, estará encendido sólo el led 6
