@@ -612,7 +612,30 @@ $ apio upload
 ```
 
 ## Probando el ACC1
-TODO
+
+Nada más configurar la FPGA (con el programa **test1.agc** cargado), aparecerá el valor **inicial del registro G** en los leds:
+
+![](https://github.com/Obijuan/ACC/raw/master/wiki/ACC1/ACC1-icezum-1.png)
+
+**El led7 está activado**, indicando que estamos en el **modo manual**. Al **apretar una vez el pulsador SW1** se muestra la primera instrucción (Que es dato colocado en la dirección 0x800):
+
+![](https://github.com/Obijuan/ACC/raw/master/wiki/ACC1/ACC1-icezum-2.png)
+
+Cada vez que **pulsemos SW1**, aparecerá el **siguiente dato**. Iremos viendo en los leds la secuencia creada, en la que se van encendiendo todos los leds, de uno en uno. **En el séptimo click de SW1 estarán todos los leds encendidos**:
+
+![](https://github.com/Obijuan/ACC/raw/master/wiki/ACC1/ACC1-icezum-3.png)
+
+Al hacer un nuevo **click en SW1** se mostrará la **instrucción TCF**:
+
+![](https://github.com/Obijuan/ACC/raw/master/wiki/ACC1/ACC1-icezum-4.png)
+
+Y al **hacer un nuevo click volveremos al principio**, mostrando el dato de la dirección inicial (0x800), repitiéndose el bucle.
+
+Si en cualquier momento **apretamos SW2**, pasaremos al **modo automático**, donde las instrucciones se irán ejecutando una tras otras, cada 350ms. **El led7 estará apagado**, indicando que estamos en modo automático
+
+![](https://github.com/Obijuan/ACC/raw/master/wiki/ACC1/ACC1-icezum-5.png)
+
+Si volvemos a **apretar SW2**, pasaremos de nuevo al **modo manual**.
 
 ### Vídeo
 
