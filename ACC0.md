@@ -442,19 +442,28 @@ $ apio upload
 
 ## Compilando la toolchain del AGC
 
-El ensamblador **yaYUL** y el simulador **yaAGC** están ya compilados para ubuntu 16.04. Para usarlo en otros sistemas, puede ser necesario compilarlo. El proceso depende de la plataforma usada:
+El ensamblador **yaYUL** y el simulador **yaAGC** están **ya compilados para ubuntu 16.04**. Para usarlo en otros sistemas, puede ser necesario compilarlo. El proceso depende de la plataforma usada:
 
 ### Compilando en Linux
 
-* Bajar o clonar [el proyecto virtualagc de github](https://github.com/avtobiff/virtualagc)
+* **Bajar o clonar** [el proyecto virtualagc de github](https://github.com/avtobiff/virtualagc)
 
 ```
 $ git clone https://github.com/avtobiff/virtualagc.git
 ```
 
-* Compilar yaYUL:
+* **Compilar yaYUL**:
+
+```
+$ cd virtualagc/yaYUL/
+$ make
+```
+Esto nos generará el ejecutable **yaYUL**
+
+* **Compilar yaAGC**:
 
 TODO
+
 
 ## Probando el ACC0
 
