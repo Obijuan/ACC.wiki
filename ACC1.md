@@ -459,6 +459,17 @@ Si modificamos el programa y cambiamos el salto a _loop2_ (en vez de a loop1), v
 
 ### test2.ags
 
+```asm
+	SETLOC 4000
+
+	NOOP
+	NOOP
+loop	OCT 63400
+	NOOP
+	OCT 77777
+	TCF loop
+```
+
 ### Ensamblado y generación de la rom
 TODO
 
