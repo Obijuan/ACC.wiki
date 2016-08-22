@@ -574,11 +574,44 @@ Como está en un bucle infinito, siempre se ejecutarán las instrucciones de la 
 [...]
 ```
 
-## Instrucciones de uso
-TODO
+* **Terminando la simulación**
 
+Para terminar ejecutamos el **comando quit**:
+
+```
+(agc) quit
+```
+
+## Instrucciones de uso
+
+Por defecto, la **rom del ACC1** contiene el programa test1.ags ya ensamblado. De forma que si no se ensambla nada, ese será el programa por defecto que se cargará en el ACC1
+
+### Instalación de las herramientas
+
+Instalar todas las herramientas y clonar el repositorio del ACC: [como se indica en las intrucciones del ACC0](https://github.com/Obijuan/ACC/wiki/ACC0#instrucciones-de-uso)
+
+### Sintetizando y cargando con icestudio
+
+* Arrancar el icestudio
+* Abrir el proyecto ACC1: ACC/hw/roadmap/11-ACC1/ACC1.ice
+* Conectar la placa Icezum Alhambra
+* Ejecutar la opción Tools/Upload
+
+### Sintetizando y cargando con Apio (línea de comandos)
+
+* Entrar en el directorio ACC/hw/roadmap/11-ACC1/
+```
+cd ACC/hw/roadmap/11-ACC1/
+```
+* Ejecutar los siguientes comandos:
+```
+$ apio clean
+[...]
+$ apio upload
+```
 
 ## Probando el ACC1
+TODO
 
 ### Vídeo
 
