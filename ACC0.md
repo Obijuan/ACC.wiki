@@ -398,6 +398,33 @@ $ cd toolchain-AGC-linux_x86_64-1/
 
 $ sudo cp * /usr/local/bin/
 ```
+
+### (opcional) Compilando la toolchain del AGC en linux
+
+El ensamblador **yaYUL** y el simulador **yaAGC** están **ya compilados para ubuntu 16.04**. Para usarlo en otros sistemas, puede ser necesario compilarlo. Las instrucciones son:
+
+* **Bajar o clonar** [el proyecto virtualagc de github](https://github.com/avtobiff/virtualagc)
+
+```
+$ git clone https://github.com/avtobiff/virtualagc.git
+```
+
+* **Compilar yaYUL**:
+
+```
+$ cd virtualagc/yaYUL/
+$ make
+```
+Esto nos generará el ejecutable **yaYUL**
+
+* **Compilar yaAGC**:
+
+```
+$ cd ../yaAGC/
+$ make
+```
+Se generará en ese mismo directorio el ejecutable **yaAGC**
+
 ### Descargar el icestudio
 
 Descargar el icestudio desde [este enlace](https://github.com/FPGAwars/icestudio/releases) y descomprimirlo
@@ -439,31 +466,6 @@ $ apio clean
 $ apio upload
 ``` 
 ¡Listo!
-
-## Compilando la toolchain del AGC
-
-El ensamblador **yaYUL** y el simulador **yaAGC** están **ya compilados para ubuntu 16.04**. Para usarlo en otros sistemas, puede ser necesario compilarlo. El proceso depende de la plataforma usada:
-
-### Compilando en Linux
-
-* **Bajar o clonar** [el proyecto virtualagc de github](https://github.com/avtobiff/virtualagc)
-
-```
-$ git clone https://github.com/avtobiff/virtualagc.git
-```
-
-* **Compilar yaYUL**:
-
-```
-$ cd virtualagc/yaYUL/
-$ make
-```
-Esto nos generará el ejecutable **yaYUL**
-
-* **Compilar yaAGC**:
-
-TODO
-
 
 ## Probando el ACC0
 
