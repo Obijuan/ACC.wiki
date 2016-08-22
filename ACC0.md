@@ -446,6 +446,14 @@ El ensamblador **yaYUL** y el simulador **yaAGC** están ya compilados para ubun
 
 ### Compilando en Linux
 
+* Bajar o clonar [el proyecto virtualagc de github](https://github.com/avtobiff/virtualagc)
+
+```
+$ git clone https://github.com/avtobiff/virtualagc.git
+```
+
+* Compilar yaYUL:
+
 TODO
 
 ## Probando el ACC0
