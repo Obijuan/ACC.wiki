@@ -599,10 +599,11 @@ Instalar todas las herramientas y clonar el repositorio del ACC: [como se indica
 
 ### Sintetizando y cargando con Apio (línea de comandos)
 
-* Entrar en el directorio ACC/hw/roadmap/11-ACC1/
+* Entrar en el directorio **ACC/hw/roadmap/11-ACC1/**
 ```
 cd ACC/hw/roadmap/11-ACC1/
 ```
+* Conectar la tarjeta Icezum Alhambra
 * Ejecutar los siguientes comandos:
 ```
 $ apio clean
