@@ -420,6 +420,17 @@ localparam DEFAULT_MODE = MANUAL_MODE;
 
 Si le asignamos el valor **AUTOMATIC_MODE**, al arrancar entrará directamente en modo automático
 
+* **Configuración de la velocidad en modo automático**:
+
+Hay predefinidas tres velocidades: SLOW, MEDIUM y FAST que se corresponden con periodos de 1.4seg, 350ms y 90ms respectivamente. Nos permiten determinar el tiempo que de esperar hasta ejecutar la siguiente instrucción (y así poder ver los leds). **Por defecto la velocidad está en MEDIUM**, pero esto se puede cambiar con la constante **AUTOMATIC_MODE_SPEED**:
+
+```verilog
+//-- Configuration for the timer of the automatic mode
+//-- Uncomment one of the options
+//localparam AUTOMATIC_MODE_SPEED = SLOW;
+localparam AUTOMATIC_MODE_SPEED = MEDIUM;
+//localparam  AUTOMATIC_MODE_SPEED = FAST;
+```
 
 ## Programas de pruebas
 
