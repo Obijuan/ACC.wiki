@@ -400,7 +400,14 @@ En el **código Verilog** hay una serie de constantes que se pueden cambiar para
 
 * **Configuración del valor inicial del registro G**
 
-TODO
+Por defecto, el ACC1 está configurado en modo manual. Arranca en el estado de espera, hasta que se apriete el pulsador y se ejecute la primera instrucción. **El valor inicial del registro G sale por los leds**. Este valor se usa para indicar que está esperando (y que no se ha ejecutado ninguna instrucción todavía). **El valor asignado es el 0xAA00**, que hace que se alternen los leds encendidos con los apagados:
+
+```verilog
+//-- Initial G-reg value (shown in leds initially)
+localparam G_INIT = 15'hAA00;
+```
+
+Podemos cambiar este valor para que se enciendan los leds que queramos (ej. todos: 0x7F00, ninguno: 0x0000, etc)
 
 ## Programas de pruebas
 
