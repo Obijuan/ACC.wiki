@@ -641,7 +641,7 @@ Si volvemos a **apretar SW2**, pasaremos de nuevo al **modo manual**.
 
 La demostración del funcionamiento del ACC1 en la Icezum Alhambra se puede ver en este vídeo de youtube:
 
-[![Click to see the youtube video](http://img.youtube.com/vi/VRBWb19pGfE/0.jpg)](https://www.youtube.com/watch?v=VRBWb19pGfE)
+[![Click to see the youtube video](http://img.youtube.com/vi/zTbuLkXq_dY/0.jpg)](https://www.youtube.com/watch?v=zTbuLkXq_dY)
 
 Primero, en el **modo manual**, se aprieta sucesivamente el **pulsador SW1** para ver los valores y observar cómo se vuelve al comienzo al ejecutarse la **instrucción TCF**. Luego se **aprieta SW2** para pasar a **modo automico** y ver la secuencia sin tener que apretar ningún botón. Finalmente se vuelve al **modo manual**
 
