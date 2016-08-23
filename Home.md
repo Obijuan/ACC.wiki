@@ -43,7 +43,10 @@ Iremos implementando el ACC poco a poco, mediante versiones simplificadas que no
 |  ACC4  | Por definir
 
 ## Historia
-TODO
+(Más recientes primero)
+
+* **2016/Julio/09**: [Noticia sobre la publicación del código fuente del apollo en Github](http://qz.com/726338/the-code-that-took-america-to-the-moon-was-just-published-to-github-and-its-like-a-1960s-time-capsule/)
+* **2016/Julio/07**: [Código subido al repo de github](https://github.com/chrislgarry/Apollo-11)
 
 ## Autor
 * Juan González-Gomez (Obijuan)
