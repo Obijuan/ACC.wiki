@@ -45,10 +45,9 @@ Iremos implementando el ACC poco a poco, mediante versiones simplificadas que no
 ## Historia
 (Más recientes primero)
 
-* **29/Julio/29**: Empecé a buscar más información y preparé mi ebook para leer durante las vacaciones: [Enlace al tuit](https://twitter.com/Obijuan_cube/status/759055140586459136)
-
+* **2016/Agosto/16**: Publicado el ACC0
+* **2016/Julio/29**: Empecé a buscar más información y preparé mi ebook para leer durante las vacaciones: [Enlace al tuit](https://twitter.com/Obijuan_cube/status/759055140586459136)
 * **2016/Julio/26**: Después de terminar la migración de la Icezum Alhambra a Kicad, se me metió en la cabeza la idea de hacer el micro del apollo en Verilog: [Enlace al tuit](https://twitter.com/Obijuan_cube/status/757993078200340481)
-
 * **2016/Julio/09**: [Noticia sobre la publicación del código fuente del apollo en Github](http://qz.com/726338/the-code-that-took-america-to-the-moon-was-just-published-to-github-and-its-like-a-1960s-time-capsule/)
 * **2016/Julio/07**: [Código subido al repo de github](https://github.com/chrislgarry/Apollo-11)
 
