@@ -18,6 +18,12 @@ El **ordenador de navegación** del [Apollo XI](https://es.wikipedia.org/wiki/Ap
 
 **Si con esta CPU lograron que el apollo navegase hasta la luna, seguro que es posible usarlo para hacer un robot siguelíneas :-D**
 
+## Vídeo de presentación
+
+VideoBlog 23: ACC: Apollo CPU  Core. Vídeo en Youtube (pinchar en la imagen)
+
+[![Click to see the youtube video](http://img.youtube.com/vi/2PzKB2mfwoU/0.jpg)](https://www.youtube.com/watch?v=2PzKB2mfwoU&index=23&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30)
+
 ## Qué es ACC
 
 El ACC (Apollo CPU Core) es una **implementación simplificada del AGC**, en **Verilog**, y que se pueda **sintetizar en FPGAs libres**. No es una réplica exacta, ni incluye toda su funcionalidad ni todas sus intrucciones. La idea es que se pueda programar utilizando un **subconjunto de las instrucciones originales**, y que se pueda usar para **nuestros proyectos de makers**
