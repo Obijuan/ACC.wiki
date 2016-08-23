@@ -649,6 +649,8 @@ Primero, en el **modo manual**, se aprieta sucesivamente el **pulsador SW1** par
 
 1. **Modificar el programa test1.ags** para que el salto no se haga a la etiqueta loop1, sino a alguna de las anteriores. Sintetizar, cargar y comprobar que se ejecuta el salto correctamente a la nueva dirección
 
+2. **Hacer un programa nuevo** que genere la secuencia del "Coche fantástico" en los leds: que la luz primero vaya hacia un lado y luego hacia otro. Sintetizarlo, cargarlo y comprobar que funciona correctamente
+
 ## Sobre esta página
 
 [[https://github.com/Obijuan/ACC/raw/master/wiki/inkscape-logo.jpg|width=50px]]  Todas las figuras están hechas con la herramienta libre [Inkscape](https://inkscape.org), en formato SVG
