@@ -84,6 +84,7 @@ Recopilación de informacion sobre la CPU del Apollo XI
 * [Implementacion del AGC en Verilog](https://github.com/donnaware/AGC), para FPGAs privativas de Alterna
 * [Ibiblio: AGC home page](http://www.ibiblio.org/apollo/). Muchísima información con todos los detalles para construir una réplica del AGC
 * [Ibliblio:AGC assembly language manual](http://www.ibiblio.org/apollo/assembly_language_manual.html). Manual del lenguaje ensamblador del AGC
+* [Documentación sobre la réplica del AGC de John Pultorak](http://klabs.org/history/build_agc/)
 
 ## Créditos
 
