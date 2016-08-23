@@ -646,7 +646,8 @@ La demostración del funcionamiento del **ACC1** en la **Icezum Alhambra** se pu
 Primero, en el **modo manual**, se aprieta sucesivamente el **pulsador SW1** para ver los valores y observar cómo se vuelve al comienzo al ejecutarse la **instrucción TCF**. Luego se **aprieta SW2** para pasar a **modo automico** y ver la secuencia sin tener que apretar ningún botón. Finalmente se vuelve al **modo manual**
 
 ## Ejercicios propuestos
-TODO
+
+1. **Modificar el programa test1.ags** para que el salto no se haga a la etiqueta loop1, sino a alguna de las anteriores. Sintetizar, cargar y comprobar que se ejecuta el salto correctamente a la nueva dirección
 
 ## Sobre esta página
 
