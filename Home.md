@@ -82,6 +82,7 @@ Recopilación de informacion sobre la CPU del Apollo XI
 * [Repositorio del software del Apollo en github](https://github.com/chrislgarry/Apollo-11)
 * [VirtualAGC: Apollo Guidance Computer Software](https://github.com/rburkey2005/virtualagc). Herramientas para trabajar con la cpu del Apollo (Toolchain)
 * [Implementacion del AGC en Verilog](https://github.com/donnaware/AGC), para FPGAs privativas de Alterna
+* [Ibiblio: AGC home page](http://www.ibiblio.org/apollo/). Muchísima información con todos los detalles para construir una réplica del AGC
 
 ## Créditos
 
