@@ -85,6 +85,7 @@ Recopilación de informacion sobre la CPU del Apollo XI
 * [Ibiblio: AGC home page](http://www.ibiblio.org/apollo/). Muchísima información con todos los detalles para construir una réplica del AGC
 * [Ibliblio:AGC assembly language manual](http://www.ibiblio.org/apollo/assembly_language_manual.html). Manual del lenguaje ensamblador del AGC
 * [Documentación sobre la réplica del AGC de John Pultorak](http://klabs.org/history/build_agc/)
+* [A Glimpse into the Apollo Guidance Computer](https://medium.com/@borja/a-glimpse-into-the-apollo-guidance-computer-8ee06e5e1a5c#.ft8z0kz6q). Entrada en el blog de un profesor de la universidad de Chicago, sobre el AGC
 
 ## Créditos
 
