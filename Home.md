@@ -81,6 +81,7 @@ Recopilación de informacion sobre la CPU del Apollo XI
 * [Noticia sobre la publicación del código fuente del apollo en Github](http://qz.com/726338/the-code-that-took-america-to-the-moon-was-just-published-to-github-and-its-like-a-1960s-time-capsule/)
 * [Repositorio del software del Apollo en github](https://github.com/chrislgarry/Apollo-11)
 * [VirtualAGC: Apollo Guidance Computer Software](https://github.com/rburkey2005/virtualagc). Herramientas para trabajar con la cpu del Apollo (Toolchain)
+* [Implementacion del AGC en Verilog](https://github.com/donnaware/AGC), para FPGAs privativas de Alterna
 
 ## Créditos
 
