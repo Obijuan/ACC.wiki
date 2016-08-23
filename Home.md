@@ -45,6 +45,10 @@ Iremos implementando el ACC poco a poco, mediante versiones simplificadas que no
 ## Historia
 (Más recientes primero)
 
+* **2016/Agosto/23**: [VideoBlog 23: ACC: Apollo CPU Core](https://www.youtube.com/watch?v=2PzKB2mfwoU&index=23&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30)
+
+* **2016/Agosto/22**: Publicado el ACC1
+
 * **2016/Agosto/16**: Publicado el ACC0
 
 * **2016/Julio/29**: Empecé a buscar más información y preparé mi ebook para leer durante las vacaciones: [Enlace al tuit](https://twitter.com/Obijuan_cube/status/759055140586459136)
