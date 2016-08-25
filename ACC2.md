@@ -5,7 +5,8 @@
 Almacenando datos en el registro A
 
 ## Introducción
-TODO
+
+Partimos del [ACC1](https://github.com/Obijuan/ACC/wiki/ACC1) al que le añadimos el **registro A** de 15 bits y la **instrucción CA** para cargar datos en él. Los 7 bits menos significativos del registro A se sacan por los leds (en vez de los bits del registro G)
 
 ## Introducción
 TODO
