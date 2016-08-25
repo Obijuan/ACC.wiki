@@ -8,11 +8,8 @@ Almacenando datos en el registro A
 
 Partimos del [ACC1](https://github.com/Obijuan/ACC/wiki/ACC1) al que le añadimos el **registro A** de 15 bits y la **instrucción CA** para cargar datos en él. Los 7 bits menos significativos del registro A se sacan por los leds (en vez de los bits del registro G)
 
-## Introducción
-TODO
-
 ## Objetivos
-TODO
+* Aprender el funcionamiento de las instrucciones que acceden a memoria para leer datos
 
 ## Resumen de instrucciones y directivas del ACC2
 
@@ -26,14 +23,17 @@ En las siguientes tablas se resumen las **instrucciones** y **directivas** del e
 | **OCT** k15   | Definir una **constante** de 15 bits, en **octal**,para que se almacene en memoria ROM | _OCT_ 67705 
 | **DEC** k15   | Definir una **constante** de 15 bits, en **decimal**, para que se almacene en memoria ROM | _DEC_ 1023 
 
+Se ha añadido la **directiva DEC** que nos permite crear una constante en decimal, en la memoria ROM. Es igual que OCT, pero especificando el **dato en decimal**
+
 ### Instrucciones
 
 | Nombre  | Opcode | Descripción | Ejemplo | Código máquina ej. (octal)
 |---------|--------|-------------|---------|-------------------
 | **TCF** k12 | 1      | Salto incondicional a la dirección k12 | _TCF_ loop | 10000 + loop
 | **NOOP** | 1         | No hacer nada. Sólo se consumen ciclos de reloj | NOOP | 10000 + dir_act + 1
-| **CA**   | 3 | Cargar el dato de la dirección k12 en el registro A | CA dato | 30000 + dato
+| **CA** k12  | 3 | Cargar el dato de la dirección k12 en el registro A | CA dato | 30000 + dato
 
+La **instrucción CA** (Clear and Add) lee un dato almacenado en la dirección indicada y lo carga en el registro A, dejándolo accesible para trabajar con él.
 
 ## Descripción del ACC2
 TODO
