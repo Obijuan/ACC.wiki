@@ -38,7 +38,7 @@ Iremos implementando el ACC poco a poco, mediante versiones simplificadas que no
 |---------------------|--------------
 |  [ACC0](https://github.com/Obijuan/ACC/wiki/ACC0) | Versión "Hola Mundo". Memoria **ROM de 2K** con **registro S** para su direccionamiento y **Registro G** (15 bits) para lectura de instrucciones
 |  [ACC1](https://github.com/Obijuan/ACC/wiki/ACC1)   |  **Unidad de control** que le permite ejecutar las instrucciones **TCF** (salto incondicional) y **NOOP** (no operación). Modo de ejecución automático y manual, seleccionable mediante pulsador
-|  [ACC2](https://github.com/Obijuan/ACC/wiki/ACC2)  | En definición...
+|  [ACC2](https://github.com/Obijuan/ACC/wiki/ACC2)  | Incorpora registro A (15 bits). Instrucción **CA** para cargar un dato almacenado en memoria en el acumulador A
 |  ACC3  | Por definir
 |  ACC4  | Por definir
 
