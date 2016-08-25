@@ -41,6 +41,7 @@ Iremos implementando el ACC poco a poco, mediante versiones simplificadas que no
 |  [ACC2](https://github.com/Obijuan/ACC/wiki/ACC2)  | Incorpora **registro A** (15 bits). Instrucción **CA** para cargar un dato almacenado en memoria en el acumulador A
 |  ACC3  | Por definir
 |  ACC4  | Por definir
+|  ....  | ....
 
 ## Historia
 (Más recientes primero)
