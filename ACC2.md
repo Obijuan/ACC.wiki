@@ -2,7 +2,7 @@
 
 # ACC2: Apollo CPU Core 2
 
-Registrando datos...
+Almacenando datos en el registro A
 
 ## Introducción
 TODO
