@@ -38,6 +38,8 @@ TODO
 
 ### Diagrama de bloques
 
+El diagrama de bloques del ACC2 se muestra en la siguiente figura:
+
 ![](https://github.com/Obijuan/ACC/raw/master/wiki/ACC2/ACC2-diagram.png)
 
 ### Ruta de datos
