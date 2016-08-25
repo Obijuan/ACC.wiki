@@ -36,7 +36,8 @@ Se ha añadido la **directiva DEC** que nos permite crear una constante en decim
 La **instrucción CA** (Clear and Add) lee un dato almacenado en la dirección indicada y lo carga en el registro A, dejándolo accesible para trabajar con él.
 
 ## Descripción del ACC2
-TODO
+
+**ACC2 = ACC1 + Registro A + Instrucción CA**
 
 ### Diagrama de bloques
 
