@@ -35,3 +35,44 @@ En las siguientes tablas se resumen las **instrucciones** y **directivas** del e
 
 ## Descripción del ACC1
 TODO
+
+### Diagrama de bloques
+
+TODO
+
+### Ruta de datos
+TODO
+
+### Unidad de control
+
+### Diagrama de estados
+
+## ACC2 en Icestudio
+
+## ACC2 en Verilog
+
+### Configuraciones
+
+## Programas de pruebas
+
+### test4.ags
+
+## Instrucciones de uso
+
+### Sintetizando y cargando con icestudio
+
+### Sintetizando y cargando con Apio (línea de comandos)
+
+## Probando el ACC2
+
+### Vídeo
+
+## Ejercicios propuestos
+
+## Sobre esta página
+
+[[https://github.com/Obijuan/ACC/raw/master/wiki/inkscape-logo.jpg|width=50px]]  Todas las figuras están hechas con la herramienta libre [Inkscape](https://inkscape.org), en formato SVG
+
+[[https://github.com/Obijuan/ACC/raw/master/wiki/freecad-logo.jpg|width=50px]] Las figuras 3D están hechas con la herramienta libre [FreeCAD](http://www.freecadweb.org/)
+
+Las **fuentes** de todas las figuras están **disponibles** [en este repositorio](https://github.com/Obijuan/ACC/tree/master/hw/roadmap/12-ACC2/doc)
