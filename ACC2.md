@@ -38,7 +38,7 @@ TODO
 
 ### Diagrama de bloques
 
-TODO
+![](https://github.com/Obijuan/ACC/raw/master/wiki/ACC2/ACC2-diagram.png)
 
 ### Ruta de datos
 TODO
