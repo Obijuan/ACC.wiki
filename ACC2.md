@@ -33,7 +33,7 @@ En las siguientes tablas se resumen las **instrucciones** y **directivas** del e
 | **CA**   | 3 | Cargar el dato de la dirección k12 en el registro A | CA dato | 30000 + dato
 
 
-## Descripción del ACC1
+## Descripción del ACC2
 TODO
 
 ### Diagrama de bloques
