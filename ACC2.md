@@ -9,7 +9,7 @@ Almacenando datos en el registro A
 Partimos del [ACC1](https://github.com/Obijuan/ACC/wiki/ACC1) al que le añadimos el **registro A** de 15 bits y la **instrucción CA** para cargar datos en él. Los 7 bits menos significativos del registro A se sacan por los leds (en vez de los bits del registro G)
 
 ## Objetivos
-* Aprender el funcionamiento de las instrucciones que acceden a memoria para leer datos
+* Aprender el funcionamiento de **las instrucciones que acceden a memoria** para leer datos
 
 ## Resumen de instrucciones y directivas del ACC2
 
