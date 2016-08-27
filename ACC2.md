@@ -49,7 +49,13 @@ El diagrama de bloques del ACC2 se muestra en la siguiente figura:
 
 Partimos de la ruta de datos del [ACC1](https://github.com/Obijuan/ACC/wiki/ACC1#diagrama-de-bloques) y añadimos los nuevos elementos.
 
-La salida de los datos de la ROM se lleva también al nuevo **registro A**. Los datos se capturan cuando se activa la **señal de control WA**
+La **salida de dato de la ROM** se conecta al registro G (como antes) y al nuevo **registro A** (de 15 bits). Cuando la **señal de control WA** se activa, el regitro A captura los datos (Necesario para la ejecución de la instrucción **CA**)
+
+El **direccionamiento de la memoria ROM** (12 bits) ahora se puede hacer desde dos registros diferentes: S ó G, dependiendo de la configuración de la **señal de control SelSG** del multiplexor. Cuando **SelSG=0**, se lee la **dirección del registro S**. Así es como se hacía siempre en el ACC1. Esto permite la **lectura de instrucciones**. Cuando **SelSG=1,** se usa el **registro G**, lo que permite acceder a la ROM para **leer datos**
+
+Los **7 bits menos significativos** del registro A se sacan por los **leds**, para poder visualizar los valores cargados en el registro A (y comprobar que la instrucción CA está funcionando correctamente)
+
+El resto de la ruta de datos es exactamente igual que la del ACC1
 
 ### Unidad de control
 
