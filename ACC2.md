@@ -59,6 +59,23 @@ El resto de la ruta de datos es exactamente igual que la del ACC1
 
 ### Unidad de control
 
+![](https://github.com/Obijuan/ACC/raw/master/wiki/ACC2/ACC2-control-unit-1.png)
+
+La unidad de control es la misma que la del ACC0, pero incluyen dos señales nuevas WA y SelGS
+
+* **WA**: Esta señal se activa para cargar datos en el registro A, y poder implementar con ella la instrucción CA
+* **SelSG**: Permite seleccionar qué registro se usará para direccionar la memoria. Cuando se están leyendo instrucciones, se usa la dirección proveniente de S. Cuando se leen datos para cargarlos en el registro A (instrucción CA) se debe usar la dirección del registro G
+
+### Resumen de las señales de control
+
+| Nombre  | Descripción 
+|---------|--------------
+| WA      | (Write A) Cargar el registro A
+| WS      | (Write S) Cargar el registro S
+| WG      | (Write G) Cargar el registro G
+| INCS    | (Increment S) Incrementar el registro S en una unidad
+| SelSG   | (Select S or G) Seleccionar qué registro (S ó G) se usará para direccionar la memoria
+
 ### Diagrama de estados
 
 ## ACC2 en Icestudio
