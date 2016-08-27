@@ -46,7 +46,10 @@ El diagrama de bloques del ACC2 se muestra en la siguiente figura:
 ![](https://github.com/Obijuan/ACC/raw/master/wiki/ACC2/ACC2-diagram.png)
 
 ### Ruta de datos
-TODO
+
+Partimos de la ruta de datos del [ACC1](https://github.com/Obijuan/ACC/wiki/ACC1#diagrama-de-bloques) y añadimos los nuevos elementos.
+
+La salida de los datos de la ROM se lleva también al nuevo **registro A**. Los datos se capturan cuando se activa la **señal de control WA**
 
 ### Unidad de control
 
