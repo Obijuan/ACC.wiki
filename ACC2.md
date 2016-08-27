@@ -70,7 +70,7 @@ La unidad de control es la misma que la del ACC0, pero incluyen dos señales nue
 
 | Nombre  | Descripción 
 |---------|--------------
-| **WA **     | (Write A) Cargar el registro A
+| **WA**     | (Write A) Cargar el registro A
 | **WS**      | (Write S) Cargar el registro S
 | **WG**      | (Write G) Cargar el registro G
 | **INCS**    | (Increment S) Incrementar el registro S en una unidad
