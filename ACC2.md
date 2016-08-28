@@ -80,6 +80,9 @@ La unidad de control es la misma que la del ACC0, pero incluyen dos señales nue
 
 ![](https://github.com/Obijuan/ACC/raw/master/wiki/ACC2/ACC2-control-unit-fsm.png)
 
+La unidad de control del ACC2 se implementa con un **autómata finito de 5 estados**. En el estado **FETCH**, todas las señales de control están a 0, por lo que se usa el registro S para direccionar la memoria 
+ROM. En el siguiente ciclo se pasa al estado **READ_INST** para leer la instrucción, que se almacena en el registro G, y se incrementa el registro S para apuntar a la dirección de la siguiente instrucción. En el siguiente ciclo se entra en el estado **EXEC** de ejecución. Si el código de operación, almacenado en G, es igual al de la **instrucción TCF**, se carga en el **registro S **la nueva dirección y se pasa al estado de **WAIT**. Si el código de oepración se corresponde con la **instrucción CA**, se selecciona el **registro G** para direccionar la memoria ROM (en esa dirección es donde se encuentra el dato a cargar en A). En el siguiente ciclo el dato ya está disponible y se pasa al estado **EXEC_CA**, donde se guarda en el **registro A**. En el siguiente ciclo se pasa a WAIT, concluyendo la ejecución de la instrucción CA
+
 ## ACC2 en Icestudio
 
 ## ACC2 en Verilog
