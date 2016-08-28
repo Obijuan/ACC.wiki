@@ -78,6 +78,8 @@ La unidad de control es la misma que la del ACC0, pero incluyen dos señales nue
 
 ### Diagrama de estados
 
+![](https://github.com/Obijuan/ACC/raw/master/wiki/ACC2/ACC2-control-unit-fsm.png)
+
 ## ACC2 en Icestudio
 
 ## ACC2 en Verilog
