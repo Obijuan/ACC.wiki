@@ -85,7 +85,7 @@ ROM. En el siguiente ciclo se pasa al estado **READ_INST** para leer la instrucc
 
 ## ACC2 en Icestudio
 
-El proyecto se encuentra en el fichero **ACC2.ice**. Se ha dividido en sus tres componentes básicos: **la ruta de datos**, **unidad de control** y la **consola de entrada**
+El proyecto se encuentra en el fichero **ACC2.ice**. Se ha utilizado el **icestudio 0.2.1-dev**. Se ha dividido en sus tres componentes básicos: **la ruta de datos**, **unidad de control** y la **consola de entrada**
 
 * **Diagrama principal**:
 
@@ -93,7 +93,11 @@ El proyecto se encuentra en el fichero **ACC2.ice**. Se ha dividido en sus tres 
 
 * **Ruta de datos**:
 
+Como icestudio 0.2.1-dev todavía no soporta buses, el cableado es un poco complicado. Y sobre todo hacer modificaciones:
+
 ![](https://github.com/Obijuan/ACC/raw/master/wiki/ACC2/ACC2-icestudio-2-datapath.png)
+
+En los próximos ACCs la ruta de datos se implementará en icestudio con un bloque de código, que incluya todo el código verilog, en vez de dividirlo en subpartes que compliquen el cableado
 
 ## ACC2 en Verilog
 
