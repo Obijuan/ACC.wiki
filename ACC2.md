@@ -99,6 +99,12 @@ Como icestudio 0.2.1-dev todavía no soporta buses, el cableado es un poco compl
 
 En los próximos ACCs la ruta de datos se implementará en icestudio con un bloque de código, que incluya todo el código verilog, en vez de dividirlo en subpartes que compliquen el cableado
 
+* **Consola de entrada**:
+
+Es la **misma que en el ACC1**, pero se ha metido en un bloque separado para que el proyecto principal quede más limpio:
+
+![](https://github.com/Obijuan/ACC/raw/master/wiki/ACC2/ACC2-icestudio-3-input-console.png)
+
 ## ACC2 en Verilog
 
 ### Configuraciones
