@@ -85,6 +85,16 @@ ROM. En el siguiente ciclo se pasa al estado **READ_INST** para leer la instrucc
 
 ## ACC2 en Icestudio
 
+El proyecto se encuentra en el fichero **ACC2.ice**. Se ha dividido en sus tres componentes básicos: **la ruta de datos**, **unidad de control** y la **consola de entrada**
+
+* **Diagrama principal**:
+
+![](https://github.com/Obijuan/ACC/raw/master/wiki/ACC2/ACC2-icestudio-1-main.png)
+
+* **Ruta de datos**:
+
+![](https://github.com/Obijuan/ACC/raw/master/wiki/ACC2/ACC2-icestudio-2-datapath.png)
+
 ## ACC2 en Verilog
 
 ### Configuraciones
