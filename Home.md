@@ -46,6 +46,8 @@ Iremos implementando el ACC poco a poco, mediante versiones simplificadas que no
 ## Historia
 (Más recientes primero)
 
+* **2016/Agosto/30**: Publican el enlace a la wiki del ACC en el [resumen de links de Evil Mad Scientist](http://www.evilmadscientist.com/2016/linkdump-august-2016/)
+
 * **2016/Agosto/23**: [VideoBlog 23: ACC: Apollo CPU Core](https://www.youtube.com/watch?v=2PzKB2mfwoU&index=23&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30)
 
 * **2016/Agosto/22**: Publicado el ACC1
