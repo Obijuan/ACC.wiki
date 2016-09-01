@@ -430,10 +430,16 @@ always @(*) begin
 end
 
 endmodule
-
 ```
 
 ### Configuraciones
+
+Además de las mismas configuraciones que el ACC1, se puede cambiar el valor inicial del registro A:
+
+```verilog
+//-- Initial A-reg value (shown in leds initially)
+localparam A_INIT = 15'h0055;
+```
 
 ## Programas de pruebas
 
