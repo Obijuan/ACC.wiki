@@ -474,7 +474,7 @@ val7    OCT 00001  #-- 0 000 001
 
 Una vez cargado el val7, el programa salta al comienzo, repitiendo la secuencia en un bucle infinito
 
-### test5.ags
+### Test5.ags
 
 Ejemplo del uso de la **directiva DEC** para almacenar un dato definido en decimal. Se cargan 2 valores decimales en el registro A, consecutivamente. Se repite en un bucle infinito. En los leds se muestra una secuencia de 2 estados
 
@@ -488,6 +488,30 @@ loop    CA val1
 #-- Datos definidos en decimal
 val1    DEC 15    # -- 0x000F
 val2    DEC 255   # -- 0x00FF
+```
+
+### Test6.ags
+
+Ejemplo de uso de las **directivas EQUALs** y **=**
+
+Es el mismo ejemplo que test5.ags, pero se definen las direcciones DATA1 y DATA2 que son iguales a val1 y val2 respectivamente. Las dos directivas son equivalentes
+
+```asm
+
+#-- Declarar DATA1 y DATA2 como sinónimos de las direcciones de val1 y val2 respectivamente
+DATA1   EQUALS val1
+DATA2   = val2
+
+	SETLOC 4000
+
+loop	CA DATA1  #-- Cargar val1 en A
+	CA DATA2  #-- Cargar val2 en A
+	TCF loop
+
+#-- Data define in decimal
+val1	DEC 255
+val2	DEC 63
+
 ```
 
 ## Instrucciones de uso
