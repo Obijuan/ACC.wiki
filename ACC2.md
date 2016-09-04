@@ -445,6 +445,33 @@ localparam A_INIT = 15'h0055;
 
 ### test4.ags
 
+Este programa **almacena** consecutivamente en el **registro A** diferentes valores cargados de memoria
+En el ACC2, los 7 bits menos significativos del registro A están conectados a los leds, por lo que este programa muestra **una secuencia de valores por los leds**
+
+```asm
+
+	SETLOC 4000
+
+loop1	CA val1   #-- Load value store in valx address
+	CA val2  
+	CA val3 
+	CA val4
+	CA val5
+	CA val6
+	CA val7   
+	TCF loop1
+
+                   #-- Mostrado por los leds
+val1	OCT 00100  #-- 1 000 000
+val2	OCT 00040  #-- 0 100 000
+val3	OCT 00020  #-- 0 010 000
+val4	OCT 00010  #-- 0 001 000
+val5	OCT 00004  #-- 0 000 100
+val6	OCT 00002  #-- 0 000 010
+val7	OCT 00001  #-- 0 000 001
+
+```
+
 ## Instrucciones de uso
 
 ### Sintetizando y cargando con icestudio
