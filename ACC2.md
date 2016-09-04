@@ -498,7 +498,8 @@ Es el mismo ejemplo que test5.ags, pero se definen las direcciones DATA1 y DATA2
 
 ```asm
 
-#-- Declarar DATA1 y DATA2 como sinónimos de las direcciones de val1 y val2 respectivamente
+#-- Declarar DATA1 y DATA2 como sinónimos de las direcciones de val1 y val2
+#-- respectivamente
 DATA1   EQUALS val1
 DATA2   = val2
 
@@ -513,6 +514,27 @@ val1	DEC 255
 val2	DEC 63
 
 ```
+
+### Ensamblado y generación de la rom
+Los programas se ensamblan igual que hicimos con el ACC1. Por ejemplo, para ensamblar **test4.ags** y generar el fichero **rom.list** con el código máquina ejecutamos:
+
+```bash
+$ yaYUL test4.ags
+[...]
+$ acc-rom.py test4.ags.bin
+[...]
+```
+Ahora ya podemos sintetizar y cargar el ACC2 (bien usando **apio** en la línea de comandos o bien **icestudio** gráficamente)
+
+
+### Simulación con yaAGS
+
+Los tres ejemplos se pueden simular con yaAGS
+
+**Para simular test4.ags seguimos los siguentes pasos**:
+
+TODO
+
 
 ## Instrucciones de uso
 
