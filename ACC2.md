@@ -633,11 +633,11 @@ El registro A no ha cambiado, porque al ejecutarse la instrucción TCF no se mod
 
 ## Instrucciones de uso
 
-### Sintetizando y cargando con icestudio
-
-### Sintetizando y cargando con Apio (línea de comandos)
+[Mismas que para el ACC1](https://github.com/Obijuan/ACC/wiki/ACC1#instrucciones-de-uso)
 
 ## Probando el ACC2
+
+TODO
 
 ### Vídeo
 
