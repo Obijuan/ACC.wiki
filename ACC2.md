@@ -476,6 +476,20 @@ Una vez cargado el val7, el programa salta al comienzo, repitiendo la secuencia 
 
 ### test5.ags
 
+Ejemplo del uso de la **directiva DEC** para almacenar un dato definido en decimal. Se cargan 2 valores decimales en el registro A, consecutivamente. Se repite en un bucle infinito. En los leds se muestra una secuencia de 2 estados
+
+```asm
+        SETLOC 4000
+
+loop    CA val1      
+        CA val2
+        TCF loop
+
+#-- Datos definidos en decimal
+val1    DEC 15    # -- 0x000F
+val2    DEC 255   # -- 0x00FF
+```
+
 ## Instrucciones de uso
 
 ### Sintetizando y cargando con icestudio
