@@ -562,33 +562,74 @@ Mostramos las primeras líneas del programa, para comprobar que es el que querem
 Ahora mostrarmos el **contenido de todos los registros**, con **info registers**:
 ```
 (agc) info registers
-A		0x0000	0
-L		0x0000	0
-Q		0x0000	0
-EB		0x0000	0
-FB		0x0000	0
-Z		0x0800	2048
-BB		0x0000	0
-ARUPT		0x0000	0
-LRUPT		0x0000	0
-QRUPT		0x0000	0
-ZRUPT		0x0000	0
-BBRUPT		0x0000	0
-BRUPT		0x0000	0
-CHAN07		0x0000	0
-CYR		0x0000	0
-SR		0x0000	0
-CYL		0x0000	0
-EDOP		0x0000	0
-INDEX		0x0000	0
-EXTEND		0x0000	0
-IRQMSK		0x0000	0
-ISR		0x0000	0
+A       0x0000  0
+L       0x0000  0
+Q       0x0000  0
+EB      0x0000  0
+FB      0x0000  0
+Z       0x0800  2048
+BB      0x0000  0
+ARUPT   0x0000  0
+LRUPT   0x0000  0
+QRUPT   0x0000  0
+ZRUPT   0x0000  0
+BBRUPT  0x0000  0
+BRUPT   0x0000  0
+CHAN07  0x0000  0
+CYR     0x0000  0
+SR      0x0000  0
+CYL     0x0000  0
+EDOP    0x0000  0
+INDEX   0x0000  0
+EXTEND  0x0000  0
+IRQMSK  0x0000  0
+ISR     0x0000  0
 (agc)
 ```
 
 El primero de todos es el **registro A**, que tiene inicialmente el **valor 0**
 
+Simulamos la primera instrucción con **step** y vemos los registros:
+
+```
+(agc) step
+loop1 () at test4.ags:10
+10		CA val2  
+(agc) info registers
+A		0x0040	64
+```
+Ahora A contiene el **valor 0x40** hexadecimal (que se corresponde con el  100 en octal o 64 en decimal)
+
+Damos un paso más de simulación y visualizamos otra vez:
+
+```
+(agc) step
+11   CA val3 
+(agc) info registers
+A    0x0020  32
+```
+
+Ahora el registro A ha vuelto a cambiar, y contiene el nuevo valor cargado (40 en octal)
+
+Podemos seguir ejecutando la simulación paso a paso, podemos ejecutar por ejemplo 5 pasos de golpe, con **step 5**:
+
+```
+(agc) step 5
+16		TCF loop1
+(agc) info registers
+A		0x0001	1
+```
+
+Vemos que ha ejecutado **hasta la ultima instrucción**, de salto, y que el **valor del registro A es 1**. Si hacemos un paso más de simulación se ejecuta el salto y volvemos al comienzo:
+
+```
+(agc) step
+9  loop1  CA val1
+(agc) info registers
+A  0x0001  1
+```
+
+El registro A no ha cambiado, porque al ejecutarse la instrucción TCF no se modifica el registro A
 
 ## Instrucciones de uso
 
