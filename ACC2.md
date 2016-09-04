@@ -533,7 +533,61 @@ Los tres ejemplos se pueden simular con yaAGS
 
 **Para simular test4.ags seguimos los siguentes pasos**:
 
-TODO
+```bash
+$ yaYUL test4.ags
+[...]
+$ yaAGC --exec=test4.ags.bin
+[...]
+(agc) 
+
+```
+
+Mostramos las primeras líneas del programa, para comprobar que es el que queremos simular, usando el comando **list 1**:
+
+```
+(agc) list 1
+1	#-- ACC2 test
+2	#-- Testing the CA insruction
+3	#-- ACC2 will load the A register with different values
+4	#-- in ACC2 The 7 less significant bytes of the A reg
+5	#--   are always shown in the leds
+6	
+7		SETLOC 4000
+8	
+9	loop1	CA val1   #-- Load value store in valx address
+10		CA val2  
+(agc)
+```
+
+Ahora mostrarmos el **contenido de todos los registros**, con **info registers**:
+```
+(agc) info registers
+A		0x0000	0
+L		0x0000	0
+Q		0x0000	0
+EB		0x0000	0
+FB		0x0000	0
+Z		0x0800	2048
+BB		0x0000	0
+ARUPT		0x0000	0
+LRUPT		0x0000	0
+QRUPT		0x0000	0
+ZRUPT		0x0000	0
+BBRUPT		0x0000	0
+BRUPT		0x0000	0
+CHAN07		0x0000	0
+CYR		0x0000	0
+SR		0x0000	0
+CYL		0x0000	0
+EDOP		0x0000	0
+INDEX		0x0000	0
+EXTEND		0x0000	0
+IRQMSK		0x0000	0
+ISR		0x0000	0
+(agc)
+```
+
+El primero de todos es el **registro A**, que tiene inicialmente el **valor 0**
 
 
 ## Instrucciones de uso
