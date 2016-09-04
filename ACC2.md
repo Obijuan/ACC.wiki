@@ -472,8 +472,9 @@ val7    OCT 00001  #-- 0 000 001
 
 ```
 
-Una vez cargado el valor7, el programa salta al comienzo, repitiendo la secuencia en un bucle infinito
+Una vez cargado el val7, el programa salta al comienzo, repitiendo la secuencia en un bucle infinito
 
+### test5.ags
 
 ## Instrucciones de uso
 
