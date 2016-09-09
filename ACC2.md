@@ -500,18 +500,18 @@ Es el mismo ejemplo que test5.ags, pero se definen las direcciones DATA1 y DATA2
 
 #-- Declarar DATA1 y DATA2 como sinónimos de las direcciones de val1 y val2
 #-- respectivamente
-DATA1   EQUALS val1
-DATA2   = val2
+DATA1 EQUALS val1
+DATA2 = val2
 
-	SETLOC 4000
+        SETLOC 4000
 
-loop	CA DATA1  #-- Cargar val1 en A
-	CA DATA2  #-- Cargar val2 en A
-	TCF loop
+loop    CA DATA1  #-- Cargar val1 en A
+        CA DATA2  #-- Cargar val2 en A
+        TCF loop
 
 #-- Data define in decimal
-val1	DEC 255
-val2	DEC 63
+val1    DEC 255
+val2    DEC 63
 
 ```
 
