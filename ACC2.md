@@ -649,10 +649,17 @@ Igual que en el ACC1, el **led7 está activado** indicando que estamos en el **m
 
 ![](https://github.com/Obijuan/ACC/raw/master/wiki/ACC2/ACC2-icezum-2.jpg)
 
-Si apretamos nuevamente el **pulsador SW1**, se ejecuta la siguiente instrucción, que carga el valor 0xXX en el **registro A** (y lo muestra por los leds)
+Si apretamos nuevamente el **pulsador SW1**, se ejecuta la siguiente instrucción, que carga el valor _00040_ (octal) en el **registro A** (y lo muestra por los leds)
 
 ![](https://github.com/Obijuan/ACC/raw/master/wiki/ACC2/ACC2-icezum-3.jpg)
 
+Cada vez que apretamos el **pulsador SW** ejecutamos la siguiente instrucción. Al llegar a la séptima pulsación, se carga el valor **00001** en el registro A
+
+![](https://github.com/Obijuan/ACC/raw/master/wiki/ACC2/ACC2-icezum-4.jpg)
+
+En la siguiente pulsación, se ejecuta la **instrucción TCF**, que no modifica el registro A y por tanto los leds no cambian. En la siguiente pulsación se carga en A el valor inicial, volviendo a comenzar la secuencia.
+
+Igual que en el ACC1, si **apretamos el SW2** pasamos al modo automático, donde se van ejecutando las instrucciones una detrás de otra
 
 
 ### Vídeo
