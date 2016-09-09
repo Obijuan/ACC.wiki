@@ -645,6 +645,8 @@ Nada más configurar la FPGA (con el programa **test4.agc** cargado), aparecerá
 
 ![](https://github.com/Obijuan/ACC/raw/master/wiki/ACC2/ACC2-icezum-1.jpg)
 
+Igual que en el ACC1, el **led7 está activado** indicando que estamos en el **modo manual**. Al **apretar una vez el pulsador SW1** se ejecuta la primera instrucción, que carga el valor 0x en el **registro A** y los muestra por los leds:
+
 TODO
 
 ### Vídeo
