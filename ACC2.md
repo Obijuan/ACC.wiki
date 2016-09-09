@@ -665,7 +665,7 @@ Igual que en el ACC1, si **apretamos el SW2** pasamos al modo automático, donde
 
 La demostración del funcionamiento del **ACC2** en la **Icezum Alhambra** se puede ver en este **vídeo de youtube**:
 
-[![Click to see the youtube video](http://img.youtube.com/vi/zTbuLkXq_dY/0.jpg)]()
+[![Click to see the youtube video](http://img.youtube.com/vi/b-M62DwlNvk/0.jpg)](https://www.youtube.com/watch?v=b-M62DwlNvk)
 
 Primero, en el **modo manual**, se aprieta sucesivamente el **pulsador SW1** para ejecutar instrucciones y ver los valores del registro A. Cuando se ejecuta la **instrucción TCF** vuelve al comienzo. Luego se **aprieta SW2** para pasar a **modo automico** y ver la secuencia sin tener que apretar ningún botón. 
 
