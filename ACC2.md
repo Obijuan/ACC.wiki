@@ -641,6 +641,10 @@ El registro A no ha cambiado, porque al ejecutarse la instrucción TCF no se mod
 
 ## Probando el ACC2
 
+Nada más configurar la FPGA (con el programa **test4.agc** cargado), aparecerá el **valor inicial del registro A** en los leds:
+
+![](https://github.com/Obijuan/ACC/raw/master/wiki/ACC2/ACC2-icezum-1.jpg)
+
 TODO
 
 ### Vídeo
