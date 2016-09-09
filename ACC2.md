@@ -22,6 +22,8 @@ En las siguientes tablas se resumen las **instrucciones** y **directivas** del e
 | **SETLOC**  k12 | Establecer la dirección de la siguiente instrucción. k12 es una dirección de 12 bits en **octal** | _SETLOC_ 4000 
 | **OCT** k15   | Definir una **constante** de 15 bits, en **octal**,para que se almacene en memoria ROM | _OCT_ 67705 
 | **DEC** k15   | Definir una **constante** de 15 bits, en **decimal**, para que se almacene en memoria ROM | _DEC_ 1023 
+| label1 EQUALS label2  | | 
+| label1 = label2       | |
 
 Se ha añadido la **directiva DEC** que nos permite crear una constante en decimal, en la memoria ROM. Es igual que OCT, pero especificando el **dato en decimal**
 
