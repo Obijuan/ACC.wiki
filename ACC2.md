@@ -671,6 +671,10 @@ Primero, en el **modo manual**, se aprieta sucesivamente el **pulsador SW1** par
 
 ## Ejercicios propuestos
 
+1. **Modificar el programa test4.ags** para que se muestre la misma secuencia la primera vez, pero que a partir de las siguientes no lo haga desde el principio, sino a partir de que el led4 está encendido
+
+2. **Hacer un programa nuevo** que genere saque los numeros 5, 17, 63 y 120 (definidos en decimal) por los leds, repitiéndose la secuencia
+
 ## Sobre esta página
 
 [[https://github.com/Obijuan/ACC/raw/master/wiki/inkscape-logo.jpg|width=50px]]  Todas las figuras están hechas con la herramienta libre [Inkscape](https://inkscape.org), en formato SVG
