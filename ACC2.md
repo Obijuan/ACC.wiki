@@ -649,7 +649,11 @@ Igual que en el ACC1, el **led7 está activado** indicando que estamos en el **m
 
 ![](https://github.com/Obijuan/ACC/raw/master/wiki/ACC2/ACC2-icezum-2.jpg)
 
-TODO
+Si apretamos nuevamente el **pulsador SW1**, se ejecuta la siguiente instrucción, que carga el valor 0xXX en el **registro A** (y lo muestra por los leds)
+
+![](https://github.com/Obijuan/ACC/raw/master/wiki/ACC2/ACC2-icezum-3.jpg)
+
+
 
 ### Vídeo
 
