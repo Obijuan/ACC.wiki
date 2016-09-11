@@ -6,7 +6,7 @@ Ejecutando la primera instrucción
 
 ## Videoblog 25
 
-[![Click to see the youtube video](http://img.youtube.com/vi/2PzKB2mfwoU/0.jpg)](https://www.youtube.com/watch?v=2PzKB2mfwoU&index=23&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30)
+[![Click to see the youtube video](http://img.youtube.com/vi/Gp6bjjnI1Oo/0.jpg)](https://www.youtube.com/watch?v=Gp6bjjnI1Oo&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=25)
 
 ## Introducción
 Partimos del [ACC0](https://github.com/Obijuan/ACC/wiki/ACC0), que almacena instrucciones en la **memoria ROM** y las muestra por los leds. Le añadimos una **unidad de control** para generar las **señales de control** necesarias para ejecutar una instrucción: **TCF**, que hace un salto incondicional. 
