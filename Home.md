@@ -71,7 +71,7 @@ Iremos implementando el ACC poco a poco, mediante versiones simplificadas que no
 
 | Código | Resto material
 |------|------
-| [[https://github.com/Obijuan/ACC/raw/master/wiki/gnu-gpl.png|width=150px]]  | [[https://github.com/Obijuan/ACC/raw/master/wiki/attribution-share-alike-creative-commons-license.png|width=150px]]
+| ![](https://github.com/Obijuan/ACC/raw/master/wiki/gnu-gpl.png) | ![](https://github.com/Obijuan/ACC/raw/master/wiki/attribution-share-alike-creative-commons-license.png)
 
 ## Más información
 
