@@ -8,7 +8,7 @@ Una CPU sintetizable en **FPGAs libres**, descrita en **Verilog**, basada en la 
 
 | [Módulo de Mando](https://es.wikipedia.org/wiki/M%C3%B3dulo_de_mando_y_servicio) | [Módulo lunar](https://es.wikipedia.org/wiki/M%C3%B3dulo_lunar)
 |-----------------|----------
-| [[https://github.com/Obijuan/ACC/raw/master/wiki/Apollo_CSM_lunar_orbit.jpg|width=300px]] | [[https://github.com/Obijuan/ACC/raw/master/wiki/5927_NASA.jpg|width=240px]]
+| ![https://github.com/Obijuan/ACC/raw/master/wiki/Apollo_CSM_lunar_orbit.jpg] | ![https://github.com/Obijuan/ACC/raw/master/wiki/5927_NASA.jpg]
 
 El **ordenador de navegación** del [Apollo XI](https://es.wikipedia.org/wiki/Apolo_11)
 (AGC) es el que controlaba la orientación y navegación del [Módulo de Mando](https://es.wikipedia.org/wiki/M%C3%B3dulo_de_mando_y_servicio) y del [Módulo lunar](https://es.wikipedia.org/wiki/M%C3%B3dulo_lunar). Había por tanto dos AGC independientes en cada misión apollo.
